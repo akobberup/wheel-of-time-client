@@ -37,7 +37,7 @@ dependencies:
   cached_network_image: ^3.3.1
 
   # Local Notifications
-  flutter_local_notifications: ^17.2.3
+  flutter_local_notifications: ^23.0.4
 
   # Date and Time Formatting
   intl: ^0.20.2

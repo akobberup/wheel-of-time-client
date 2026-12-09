@@ -65,7 +65,7 @@ class NotificationService {
 
     try {
       final initialized = await _notifications.initialize(
-        initSettings,
+        settings: initSettings,
         onDidReceiveNotificationResponse: _onNotificationTapped,
       );
 
@@ -150,10 +150,10 @@ class NotificationService {
 
     try {
       await _notifications.show(
-        id,
-        title,
-        body,
-        details,
+        id: id,
+        title: title,
+        body: body,
+        notificationDetails: details,
         payload: notification.id,
       );
 
@@ -211,7 +211,7 @@ class NotificationService {
     if (!_initialized) return;
 
     final id = notificationId.hashCode;
-    await _notifications.cancel(id);
+    await _notifications.cancel(id: id);
   }
 
   /// Cancel all notifications
