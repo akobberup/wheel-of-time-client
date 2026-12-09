@@ -32,7 +32,7 @@ RUN flutter pub get
 COPY . .
 
 # Generer code (freezed, json_serializable)
-RUN dart run build_runner build --delete-conflicting-outputs
+RUN dart run build_runner build
 
 # Accept build version and time arguments
 ARG BUILD_VERSION=unknown
