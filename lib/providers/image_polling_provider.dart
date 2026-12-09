@@ -42,6 +42,11 @@ class ImagePollingService {
 
     await Future.delayed(_pollingInterval);
 
+    // Provideren genopbygges når auth-state ændres (fx ved token-refresh). Riverpod 3
+    // kaster ved brug af en disposed ref, så en gammel instans stopper her i stedet for
+    // at fejle og prøve igen med flere API-kald.
+    if (!_ref.mounted) return;
+
     try {
       final task = await _apiService.getTask(taskId);
 
