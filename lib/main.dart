@@ -18,6 +18,8 @@ import 'providers/fcm_provider.dart';
 import 'router/app_router.dart';
 import 'screens/update_required_screen.dart';
 import 'services/fcm_service.dart';
+import 'services/play_update_service.dart';
+import 'l10n/app_strings.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -86,6 +88,9 @@ class AarshjuletApp extends ConsumerStatefulWidget {
 class _AarshjuletAppState extends ConsumerState<AarshjuletApp>
     with WidgetsBindingObserver {
   Timer? _flushTimer;
+  final _playUpdateService = PlayUpdateService();
+  final _scaffoldMessengerKey = GlobalKey<ScaffoldMessengerState>();
+  bool _updateReadyShown = false;
 
   /// Hvor ofte log-køen forsøges tømt mens app'en er i forgrunden.
   static const Duration _flushInterval = Duration(seconds: 60);
@@ -99,6 +104,30 @@ class _AarshjuletAppState extends ConsumerState<AarshjuletApp>
     _flushTimer = Timer.periodic(_flushInterval, (_) {
       ref.read(logQueueProvider).flush();
     });
+
+    _checkForPlayUpdate();
+  }
+
+  /// Henter en nyere version fra Play i baggrunden og tilbyder genstart,
+  /// når den er klar.
+  Future<void> _checkForPlayUpdate() async {
+    if (_updateReadyShown) return;
+    final ready = await _playUpdateService.checkAndDownload();
+    final messenger = _scaffoldMessengerKey.currentState;
+    if (!ready || !mounted || messenger == null || _updateReadyShown) return;
+    _updateReadyShown = true;
+
+    final strings = AppStrings.of(messenger.context);
+    messenger.showSnackBar(
+      SnackBar(
+        content: Text(strings.updateDownloadedMessage),
+        duration: const Duration(days: 1),
+        action: SnackBarAction(
+          label: strings.updateDownloadedRestart,
+          onPressed: _playUpdateService.install,
+        ),
+      ),
+    );
   }
 
   @override
@@ -107,6 +136,7 @@ class _AarshjuletAppState extends ConsumerState<AarshjuletApp>
     // blevet tilgængelig mens app'en lå i baggrunden.
     if (state == AppLifecycleState.resumed) {
       ref.read(logQueueProvider).flush();
+      _checkForPlayUpdate();
     }
   }
 
@@ -142,6 +172,7 @@ class _AarshjuletAppState extends ConsumerState<AarshjuletApp>
     return MaterialApp.router(
       title: 'Årshjulet',
       debugShowCheckedModeBanner: false,
+      scaffoldMessengerKey: _scaffoldMessengerKey,
       locale: locale,
       supportedLocales: const [
         Locale('en', ''), // English

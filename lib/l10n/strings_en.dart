@@ -889,6 +889,12 @@ class StringsEn extends AppStrings {
   String get updateRequiredMessage => 'Your version of Årshjulet is too old. Please update to continue.';
 
   @override
+  String get updateDownloadedMessage => 'A new version of Årshjulet has been downloaded';
+
+  @override
+  String get updateDownloadedRestart => 'Restart';
+
+  @override
   String get updateRequiredOpenStore => 'Open store and update';
 
   @override

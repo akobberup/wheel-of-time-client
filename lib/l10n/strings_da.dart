@@ -869,6 +869,12 @@ class StringsDa extends AppStrings {
   String get updateRequiredMessage => 'Din version af Årshjulet er for gammel. Opdatér for at fortsætte.';
 
   @override
+  String get updateDownloadedMessage => 'Ny version af Årshjulet er hentet';
+
+  @override
+  String get updateDownloadedRestart => 'Genstart';
+
+  @override
   String get updateRequiredOpenStore => 'Åbn butik og opdatér';
 
   @override

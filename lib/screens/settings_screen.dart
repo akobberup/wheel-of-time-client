@@ -11,6 +11,7 @@ import '../providers/theme_provider.dart';
 import '../providers/auth_provider.dart';
 import '../providers/locale_provider.dart';
 import '../providers/user_settings_provider.dart';
+import '../providers/app_version_provider.dart';
 import '../widgets/settings/color_picker_grid.dart';
 import '../config/version_config.dart';
 import '../l10n/app_strings.dart';
@@ -252,7 +253,10 @@ class SettingsScreen extends ConsumerWidget {
                           _InfoRow(
                             icon: Icons.info_outline_rounded,
                             title: strings.version,
-                            value: VersionConfig.version,
+                            value: ref.watch(appVersionProvider).maybeWhen(
+                                  data: (v) => v,
+                                  orElse: () => VersionConfig.shortVersion,
+                                ),
                             isDark: isDark,
                           ),
                           Divider(
@@ -265,7 +269,7 @@ class SettingsScreen extends ConsumerWidget {
                             icon: Icons.calendar_today_outlined,
                             title: strings.build,
                             value: VersionConfig.buildTime.isNotEmpty
-                                ? VersionConfig.buildTime
+                                ? VersionConfig.buildLabel
                                 : strings.development,
                             isDark: isDark,
                           ),
@@ -741,12 +745,16 @@ class _InfoRow extends StatelessWidget {
             color: textColor,
           ),
         ),
-        const Spacer(),
-        Text(
-          value,
-          style: TextStyle(
-            fontSize: 14,
-            color: valueColor,
+        const SizedBox(width: 16),
+        Expanded(
+          child: Text(
+            value,
+            textAlign: TextAlign.end,
+            overflow: TextOverflow.ellipsis,
+            style: TextStyle(
+              fontSize: 14,
+              color: valueColor,
+            ),
           ),
         ),
       ],

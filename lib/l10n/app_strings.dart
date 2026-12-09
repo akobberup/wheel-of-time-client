@@ -302,6 +302,8 @@ abstract class AppStrings {
   String get updateRequiredTitle;
   String get updateRequiredMessage;
   String get updateRequiredOpenStore;
+  String get updateDownloadedMessage;
+  String get updateDownloadedRestart;
   String get onTime;
   String get late;
   String get contributedToStreak;
