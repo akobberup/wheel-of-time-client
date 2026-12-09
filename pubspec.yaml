@@ -55,7 +55,7 @@ dependencies:
   universal_html: ^2.2.4
 
   # Deklarativ routing med browser historik support
-  go_router: ^14.6.2
+  go_router: ^18.2.0
 
   # URL Launcher (åbn links, emails, telefonnumre)
   url_launcher: ^6.2.5
