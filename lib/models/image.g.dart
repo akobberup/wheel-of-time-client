@@ -6,17 +6,16 @@ part of 'image.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$ImageUploadResponseImpl _$$ImageUploadResponseImplFromJson(
-        Map<String, dynamic> json) =>
-    _$ImageUploadResponseImpl(
+_ImageUploadResponse _$ImageUploadResponseFromJson(Map<String, dynamic> json) =>
+    _ImageUploadResponse(
       imageId: (json['imageId'] as num).toInt(),
       imagePath: json['imagePath'] as String,
       thumbnailPath: json['thumbnailPath'] as String,
       imageSource: $enumDecode(_$ImageSourceEnumMap, json['imageSource']),
     );
 
-Map<String, dynamic> _$$ImageUploadResponseImplToJson(
-        _$ImageUploadResponseImpl instance) =>
+Map<String, dynamic> _$ImageUploadResponseToJson(
+        _ImageUploadResponse instance) =>
     <String, dynamic>{
       'imageId': instance.imageId,
       'imagePath': instance.imagePath,

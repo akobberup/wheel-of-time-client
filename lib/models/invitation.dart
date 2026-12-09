@@ -5,7 +5,7 @@ part 'invitation.freezed.dart';
 part 'invitation.g.dart';
 
 @freezed
-class InvitationResponse with _$InvitationResponse {
+abstract class InvitationResponse with _$InvitationResponse {
   const factory InvitationResponse({
     required int id,
     required int taskListId,
@@ -22,7 +22,7 @@ class InvitationResponse with _$InvitationResponse {
 }
 
 @freezed
-class CreateInvitationRequest with _$CreateInvitationRequest {
+abstract class CreateInvitationRequest with _$CreateInvitationRequest {
   const factory CreateInvitationRequest({
     required int taskListId,
     required String emailAddress,

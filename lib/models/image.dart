@@ -5,7 +5,7 @@ part 'image.freezed.dart';
 part 'image.g.dart';
 
 @freezed
-class ImageUploadResponse with _$ImageUploadResponse {
+abstract class ImageUploadResponse with _$ImageUploadResponse {
   const factory ImageUploadResponse({
     required int imageId,
     required String imagePath,

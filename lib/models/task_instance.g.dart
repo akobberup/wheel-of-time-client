@@ -6,9 +6,9 @@ part of 'task_instance.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$TaskInstanceResponseImpl _$$TaskInstanceResponseImplFromJson(
+_TaskInstanceResponse _$TaskInstanceResponseFromJson(
         Map<String, dynamic> json) =>
-    _$TaskInstanceResponseImpl(
+    _TaskInstanceResponse(
       id: (json['id'] as num).toInt(),
       taskId: (json['taskId'] as num).toInt(),
       taskListId: (json['taskListId'] as num?)?.toInt(),
@@ -38,8 +38,8 @@ _$TaskInstanceResponseImpl _$$TaskInstanceResponseImplFromJson(
           const [],
     );
 
-Map<String, dynamic> _$$TaskInstanceResponseImplToJson(
-        _$TaskInstanceResponseImpl instance) =>
+Map<String, dynamic> _$TaskInstanceResponseToJson(
+        _TaskInstanceResponse instance) =>
     <String, dynamic>{
       'id': instance.id,
       'taskId': instance.taskId,
@@ -66,25 +66,25 @@ const _$TaskInstanceStatusEnumMap = {
   TaskInstanceStatus.dismissed: 'DISMISSED',
 };
 
-_$RetroactiveCompleteRequestImpl _$$RetroactiveCompleteRequestImplFromJson(
+_RetroactiveCompleteRequest _$RetroactiveCompleteRequestFromJson(
         Map<String, dynamic> json) =>
-    _$RetroactiveCompleteRequestImpl(
+    _RetroactiveCompleteRequest(
       completedByUserId: (json['completedByUserId'] as num).toInt(),
       optionalComment: json['optionalComment'] as String?,
       optionalImageId: (json['optionalImageId'] as num?)?.toInt(),
     );
 
-Map<String, dynamic> _$$RetroactiveCompleteRequestImplToJson(
-        _$RetroactiveCompleteRequestImpl instance) =>
+Map<String, dynamic> _$RetroactiveCompleteRequestToJson(
+        _RetroactiveCompleteRequest instance) =>
     <String, dynamic>{
       'completedByUserId': instance.completedByUserId,
       'optionalComment': instance.optionalComment,
       'optionalImageId': instance.optionalImageId,
     };
 
-_$CreateTaskInstanceRequestImpl _$$CreateTaskInstanceRequestImplFromJson(
+_CreateTaskInstanceRequest _$CreateTaskInstanceRequestFromJson(
         Map<String, dynamic> json) =>
-    _$CreateTaskInstanceRequestImpl(
+    _CreateTaskInstanceRequest(
       taskId: (json['taskId'] as num).toInt(),
       completedDateTime: json['completedDateTime'] == null
           ? null
@@ -93,8 +93,8 @@ _$CreateTaskInstanceRequestImpl _$$CreateTaskInstanceRequestImplFromJson(
       optionalComment: json['optionalComment'] as String?,
     );
 
-Map<String, dynamic> _$$CreateTaskInstanceRequestImplToJson(
-        _$CreateTaskInstanceRequestImpl instance) =>
+Map<String, dynamic> _$CreateTaskInstanceRequestToJson(
+        _CreateTaskInstanceRequest instance) =>
     <String, dynamic>{
       'taskId': instance.taskId,
       'completedDateTime': instance.completedDateTime?.toIso8601String(),

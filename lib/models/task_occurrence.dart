@@ -10,7 +10,7 @@ part 'task_occurrence.g.dart';
 /// Represents a specific future occurrence of a recurring task.
 /// Each occurrence has a unique combination of taskId and dueDate.
 @freezed
-class UpcomingTaskOccurrenceResponse with _$UpcomingTaskOccurrenceResponse {
+abstract class UpcomingTaskOccurrenceResponse with _$UpcomingTaskOccurrenceResponse {
   const factory UpcomingTaskOccurrenceResponse({
     required String occurrenceId,
     int? taskInstanceId,

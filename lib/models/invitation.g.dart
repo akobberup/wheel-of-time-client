@@ -6,9 +6,8 @@ part of 'invitation.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$InvitationResponseImpl _$$InvitationResponseImplFromJson(
-        Map<String, dynamic> json) =>
-    _$InvitationResponseImpl(
+_InvitationResponse _$InvitationResponseFromJson(Map<String, dynamic> json) =>
+    _InvitationResponse(
       id: (json['id'] as num).toInt(),
       taskListId: (json['taskListId'] as num).toInt(),
       taskListName: json['taskListName'] as String,
@@ -19,8 +18,7 @@ _$InvitationResponseImpl _$$InvitationResponseImplFromJson(
       currentStateDate: DateTime.parse(json['currentStateDate'] as String),
     );
 
-Map<String, dynamic> _$$InvitationResponseImplToJson(
-        _$InvitationResponseImpl instance) =>
+Map<String, dynamic> _$InvitationResponseToJson(_InvitationResponse instance) =>
     <String, dynamic>{
       'id': instance.id,
       'taskListId': instance.taskListId,
@@ -40,15 +38,15 @@ const _$InvitationStateEnumMap = {
   InvitationState.CANCELLED: 'CANCELLED',
 };
 
-_$CreateInvitationRequestImpl _$$CreateInvitationRequestImplFromJson(
+_CreateInvitationRequest _$CreateInvitationRequestFromJson(
         Map<String, dynamic> json) =>
-    _$CreateInvitationRequestImpl(
+    _CreateInvitationRequest(
       taskListId: (json['taskListId'] as num).toInt(),
       emailAddress: json['emailAddress'] as String,
     );
 
-Map<String, dynamic> _$$CreateInvitationRequestImplToJson(
-        _$CreateInvitationRequestImpl instance) =>
+Map<String, dynamic> _$CreateInvitationRequestToJson(
+        _CreateInvitationRequest instance) =>
     <String, dynamic>{
       'taskListId': instance.taskListId,
       'emailAddress': instance.emailAddress,

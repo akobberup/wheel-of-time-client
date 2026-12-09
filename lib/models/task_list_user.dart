@@ -5,7 +5,7 @@ part 'task_list_user.freezed.dart';
 part 'task_list_user.g.dart';
 
 @freezed
-class TaskListUserResponse with _$TaskListUserResponse {
+abstract class TaskListUserResponse with _$TaskListUserResponse {
   const factory TaskListUserResponse({
     required int id,
     required int taskListId,

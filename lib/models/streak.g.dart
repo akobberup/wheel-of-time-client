@@ -6,8 +6,8 @@ part of 'streak.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$StreakResponseImpl _$$StreakResponseImplFromJson(Map<String, dynamic> json) =>
-    _$StreakResponseImpl(
+_StreakResponse _$StreakResponseFromJson(Map<String, dynamic> json) =>
+    _StreakResponse(
       id: (json['id'] as num).toInt(),
       taskId: (json['taskId'] as num).toInt(),
       startDate: DateTime.parse(json['startDate'] as String),
@@ -19,8 +19,7 @@ _$StreakResponseImpl _$$StreakResponseImplFromJson(Map<String, dynamic> json) =>
       instanceCount: (json['instanceCount'] as num?)?.toInt() ?? 0,
     );
 
-Map<String, dynamic> _$$StreakResponseImplToJson(
-        _$StreakResponseImpl instance) =>
+Map<String, dynamic> _$StreakResponseToJson(_StreakResponse instance) =>
     <String, dynamic>{
       'id': instance.id,
       'taskId': instance.taskId,

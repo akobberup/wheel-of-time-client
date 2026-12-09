@@ -13,7 +13,7 @@ enum ClientSupportStatus {
 }
 
 @freezed
-class ClientSupportResponse with _$ClientSupportResponse {
+abstract class ClientSupportResponse with _$ClientSupportResponse {
   const factory ClientSupportResponse({
     required ClientSupportStatus status,
     required String currentVersion,

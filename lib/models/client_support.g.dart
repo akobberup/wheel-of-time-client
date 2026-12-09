@@ -6,17 +6,17 @@ part of 'client_support.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$ClientSupportResponseImpl _$$ClientSupportResponseImplFromJson(
+_ClientSupportResponse _$ClientSupportResponseFromJson(
         Map<String, dynamic> json) =>
-    _$ClientSupportResponseImpl(
+    _ClientSupportResponse(
       status: $enumDecode(_$ClientSupportStatusEnumMap, json['status']),
       currentVersion: json['currentVersion'] as String,
       minimumSupportedVersion: json['minimumSupportedVersion'] as String,
       latestVersion: json['latestVersion'] as String,
     );
 
-Map<String, dynamic> _$$ClientSupportResponseImplToJson(
-        _$ClientSupportResponseImpl instance) =>
+Map<String, dynamic> _$ClientSupportResponseToJson(
+        _ClientSupportResponse instance) =>
     <String, dynamic>{
       'status': _$ClientSupportStatusEnumMap[instance.status]!,
       'currentVersion': instance.currentVersion,

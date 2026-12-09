@@ -7,7 +7,7 @@ part 'user_settings.g.dart';
 
 /// Response model for user settings including theme and preferences
 @freezed
-class UserSettingsResponse with _$UserSettingsResponse {
+abstract class UserSettingsResponse with _$UserSettingsResponse {
   const factory UserSettingsResponse({
     required int id,
     required int userId,
@@ -33,7 +33,7 @@ class UserSettingsResponse with _$UserSettingsResponse {
 
 /// Request model for updating user settings (partial updates supported)
 @freezed
-class UpdateUserSettingsRequest with _$UpdateUserSettingsRequest {
+abstract class UpdateUserSettingsRequest with _$UpdateUserSettingsRequest {
   const factory UpdateUserSettingsRequest({
     String? mainThemeColor,
     bool? darkModeEnabled,

@@ -5,7 +5,7 @@ part 'task_list.freezed.dart';
 part 'task_list.g.dart';
 
 @freezed
-class TaskListResponse with _$TaskListResponse {
+abstract class TaskListResponse with _$TaskListResponse {
   const factory TaskListResponse({
     required int id,
     required String name,
@@ -24,7 +24,7 @@ class TaskListResponse with _$TaskListResponse {
 }
 
 @freezed
-class CreateTaskListRequest with _$CreateTaskListRequest {
+abstract class CreateTaskListRequest with _$CreateTaskListRequest {
   const factory CreateTaskListRequest({
     required String name,
     String? description,
@@ -43,7 +43,7 @@ class CreateTaskListRequest with _$CreateTaskListRequest {
 }
 
 @freezed
-class UpdateTaskListRequest with _$UpdateTaskListRequest {
+abstract class UpdateTaskListRequest with _$UpdateTaskListRequest {
   const factory UpdateTaskListRequest({
     String? name,
     String? description,

@@ -6,9 +6,9 @@ part of 'user_settings.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$UserSettingsResponseImpl _$$UserSettingsResponseImplFromJson(
+_UserSettingsResponse _$UserSettingsResponseFromJson(
         Map<String, dynamic> json) =>
-    _$UserSettingsResponseImpl(
+    _UserSettingsResponse(
       id: (json['id'] as num).toInt(),
       userId: (json['userId'] as num).toInt(),
       mainThemeColor: json['mainThemeColor'] as String,
@@ -24,8 +24,8 @@ _$UserSettingsResponseImpl _$$UserSettingsResponseImplFromJson(
       updatedAt: DateTime.parse(json['updatedAt'] as String),
     );
 
-Map<String, dynamic> _$$UserSettingsResponseImplToJson(
-        _$UserSettingsResponseImpl instance) =>
+Map<String, dynamic> _$UserSettingsResponseToJson(
+        _UserSettingsResponse instance) =>
     <String, dynamic>{
       'id': instance.id,
       'userId': instance.userId,
@@ -48,9 +48,9 @@ const _$GenderEnumMap = {
   Gender.OTHER: 'OTHER',
 };
 
-_$UpdateUserSettingsRequestImpl _$$UpdateUserSettingsRequestImplFromJson(
+_UpdateUserSettingsRequest _$UpdateUserSettingsRequestFromJson(
         Map<String, dynamic> json) =>
-    _$UpdateUserSettingsRequestImpl(
+    _UpdateUserSettingsRequest(
       mainThemeColor: json['mainThemeColor'] as String?,
       darkModeEnabled: json['darkModeEnabled'] as bool?,
       pushInvitations: json['pushInvitations'] as bool?,
@@ -62,8 +62,8 @@ _$UpdateUserSettingsRequestImpl _$$UpdateUserSettingsRequestImplFromJson(
       birthYear: (json['birthYear'] as num?)?.toInt(),
     );
 
-Map<String, dynamic> _$$UpdateUserSettingsRequestImplToJson(
-        _$UpdateUserSettingsRequestImpl instance) =>
+Map<String, dynamic> _$UpdateUserSettingsRequestToJson(
+        _UpdateUserSettingsRequest instance) =>
     <String, dynamic>{
       'mainThemeColor': instance.mainThemeColor,
       'darkModeEnabled': instance.darkModeEnabled,

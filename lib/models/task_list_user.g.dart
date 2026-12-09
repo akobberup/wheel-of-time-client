@@ -6,9 +6,9 @@ part of 'task_list_user.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$TaskListUserResponseImpl _$$TaskListUserResponseImplFromJson(
+_TaskListUserResponse _$TaskListUserResponseFromJson(
         Map<String, dynamic> json) =>
-    _$TaskListUserResponseImpl(
+    _TaskListUserResponse(
       id: (json['id'] as num).toInt(),
       taskListId: (json['taskListId'] as num).toInt(),
       taskListName: json['taskListName'] as String,
@@ -20,8 +20,8 @@ _$TaskListUserResponseImpl _$$TaskListUserResponseImplFromJson(
       addedByUserName: json['addedByUserName'] as String,
     );
 
-Map<String, dynamic> _$$TaskListUserResponseImplToJson(
-        _$TaskListUserResponseImpl instance) =>
+Map<String, dynamic> _$TaskListUserResponseToJson(
+        _TaskListUserResponse instance) =>
     <String, dynamic>{
       'id': instance.id,
       'taskListId': instance.taskListId,

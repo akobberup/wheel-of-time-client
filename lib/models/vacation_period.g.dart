@@ -6,9 +6,9 @@ part of 'vacation_period.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$VacationPeriodResponseImpl _$$VacationPeriodResponseImplFromJson(
+_VacationPeriodResponse _$VacationPeriodResponseFromJson(
         Map<String, dynamic> json) =>
-    _$VacationPeriodResponseImpl(
+    _VacationPeriodResponse(
       id: (json['id'] as num).toInt(),
       userId: (json['userId'] as num).toInt(),
       name: json['name'] as String,
@@ -16,8 +16,8 @@ _$VacationPeriodResponseImpl _$$VacationPeriodResponseImplFromJson(
       endDate: DateTime.parse(json['endDate'] as String),
     );
 
-Map<String, dynamic> _$$VacationPeriodResponseImplToJson(
-        _$VacationPeriodResponseImpl instance) =>
+Map<String, dynamic> _$VacationPeriodResponseToJson(
+        _VacationPeriodResponse instance) =>
     <String, dynamic>{
       'id': instance.id,
       'userId': instance.userId,
@@ -26,25 +26,25 @@ Map<String, dynamic> _$$VacationPeriodResponseImplToJson(
       'endDate': instance.endDate.toIso8601String(),
     };
 
-_$CreateVacationPeriodRequestImpl _$$CreateVacationPeriodRequestImplFromJson(
+_CreateVacationPeriodRequest _$CreateVacationPeriodRequestFromJson(
         Map<String, dynamic> json) =>
-    _$CreateVacationPeriodRequestImpl(
+    _CreateVacationPeriodRequest(
       name: json['name'] as String,
       startDate: DateTime.parse(json['startDate'] as String),
       endDate: DateTime.parse(json['endDate'] as String),
     );
 
-Map<String, dynamic> _$$CreateVacationPeriodRequestImplToJson(
-        _$CreateVacationPeriodRequestImpl instance) =>
+Map<String, dynamic> _$CreateVacationPeriodRequestToJson(
+        _CreateVacationPeriodRequest instance) =>
     <String, dynamic>{
       'name': instance.name,
       'startDate': instance.startDate.toIso8601String(),
       'endDate': instance.endDate.toIso8601String(),
     };
 
-_$UpdateVacationPeriodRequestImpl _$$UpdateVacationPeriodRequestImplFromJson(
+_UpdateVacationPeriodRequest _$UpdateVacationPeriodRequestFromJson(
         Map<String, dynamic> json) =>
-    _$UpdateVacationPeriodRequestImpl(
+    _UpdateVacationPeriodRequest(
       name: json['name'] as String?,
       startDate: json['startDate'] == null
           ? null
@@ -54,8 +54,8 @@ _$UpdateVacationPeriodRequestImpl _$$UpdateVacationPeriodRequestImplFromJson(
           : DateTime.parse(json['endDate'] as String),
     );
 
-Map<String, dynamic> _$$UpdateVacationPeriodRequestImplToJson(
-        _$UpdateVacationPeriodRequestImpl instance) =>
+Map<String, dynamic> _$UpdateVacationPeriodRequestToJson(
+        _UpdateVacationPeriodRequest instance) =>
     <String, dynamic>{
       'name': instance.name,
       'startDate': instance.startDate?.toIso8601String(),

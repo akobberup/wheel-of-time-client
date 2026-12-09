@@ -5,7 +5,7 @@ part 'vacation_period.g.dart';
 
 /// En brugers ferieperiode (feriekalender).
 @freezed
-class VacationPeriodResponse with _$VacationPeriodResponse {
+abstract class VacationPeriodResponse with _$VacationPeriodResponse {
   const factory VacationPeriodResponse({
     required int id,
     required int userId,
@@ -20,7 +20,7 @@ class VacationPeriodResponse with _$VacationPeriodResponse {
 
 /// Request til oprettelse af en ferieperiode.
 @freezed
-class CreateVacationPeriodRequest with _$CreateVacationPeriodRequest {
+abstract class CreateVacationPeriodRequest with _$CreateVacationPeriodRequest {
   const factory CreateVacationPeriodRequest({
     required String name,
     required DateTime startDate,
@@ -33,7 +33,7 @@ class CreateVacationPeriodRequest with _$CreateVacationPeriodRequest {
 
 /// Request til partial update af en ferieperiode. Kun ikke-null felter sendes.
 @freezed
-class UpdateVacationPeriodRequest with _$UpdateVacationPeriodRequest {
+abstract class UpdateVacationPeriodRequest with _$UpdateVacationPeriodRequest {
   const factory UpdateVacationPeriodRequest({
     String? name,
     DateTime? startDate,

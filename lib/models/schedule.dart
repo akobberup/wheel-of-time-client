@@ -6,7 +6,7 @@ part 'schedule.freezed.dart';
 /// Base class for task schedules using freezed unions
 /// Matches the polymorphic structure from the backend
 @freezed
-class TaskSchedule with _$TaskSchedule {
+sealed class TaskSchedule with _$TaskSchedule {
   /// Interval-based schedule: "Every X days/weeks/months/years"
   const factory TaskSchedule.interval({
     required RepeatUnit repeatUnit,

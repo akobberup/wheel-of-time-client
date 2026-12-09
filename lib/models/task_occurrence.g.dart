@@ -6,39 +6,38 @@ part of 'task_occurrence.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$UpcomingTaskOccurrenceResponseImpl
-    _$$UpcomingTaskOccurrenceResponseImplFromJson(Map<String, dynamic> json) =>
-        _$UpcomingTaskOccurrenceResponseImpl(
-          occurrenceId: json['occurrenceId'] as String,
-          taskInstanceId: (json['taskInstanceId'] as num?)?.toInt(),
-          taskId: (json['taskId'] as num).toInt(),
-          taskName: json['taskName'] as String,
-          description: json['description'] as String?,
-          taskListId: (json['taskListId'] as num).toInt(),
-          taskListName: json['taskListName'] as String,
-          dueDate: DateTime.parse(json['dueDate'] as String),
-          alarmAtTimeOfDay: const LocalTimeConverter()
-              .fromJson(json['alarmAtTimeOfDay'] as String?),
-          completionWindowHours:
-              (json['completionWindowHours'] as num?)?.toInt(),
-          taskImagePath: json['taskImagePath'] as String?,
-          totalCompletions: (json['totalCompletions'] as num?)?.toInt() ?? 0,
-          currentStreak: json['currentStreak'] == null
-              ? null
-              : StreakResponse.fromJson(
-                  json['currentStreak'] as Map<String, dynamic>),
-          schedule: const TaskScheduleConverter()
-              .fromJson(json['schedule'] as Map<String, dynamic>),
-          occurrenceNumber: (json['occurrenceNumber'] as num?)?.toInt() ?? 1,
-          isNextOccurrence: json['isNextOccurrence'] as bool? ?? false,
-          taskListPrimaryColor: json['taskListPrimaryColor'] as String?,
-          taskListSecondaryColor: json['taskListSecondaryColor'] as String?,
-          assignedUserId: (json['assignedUserId'] as num?)?.toInt(),
-          assignedUserName: json['assignedUserName'] as String?,
-        );
+_UpcomingTaskOccurrenceResponse _$UpcomingTaskOccurrenceResponseFromJson(
+        Map<String, dynamic> json) =>
+    _UpcomingTaskOccurrenceResponse(
+      occurrenceId: json['occurrenceId'] as String,
+      taskInstanceId: (json['taskInstanceId'] as num?)?.toInt(),
+      taskId: (json['taskId'] as num).toInt(),
+      taskName: json['taskName'] as String,
+      description: json['description'] as String?,
+      taskListId: (json['taskListId'] as num).toInt(),
+      taskListName: json['taskListName'] as String,
+      dueDate: DateTime.parse(json['dueDate'] as String),
+      alarmAtTimeOfDay: const LocalTimeConverter()
+          .fromJson(json['alarmAtTimeOfDay'] as String?),
+      completionWindowHours: (json['completionWindowHours'] as num?)?.toInt(),
+      taskImagePath: json['taskImagePath'] as String?,
+      totalCompletions: (json['totalCompletions'] as num?)?.toInt() ?? 0,
+      currentStreak: json['currentStreak'] == null
+          ? null
+          : StreakResponse.fromJson(
+              json['currentStreak'] as Map<String, dynamic>),
+      schedule: const TaskScheduleConverter()
+          .fromJson(json['schedule'] as Map<String, dynamic>),
+      occurrenceNumber: (json['occurrenceNumber'] as num?)?.toInt() ?? 1,
+      isNextOccurrence: json['isNextOccurrence'] as bool? ?? false,
+      taskListPrimaryColor: json['taskListPrimaryColor'] as String?,
+      taskListSecondaryColor: json['taskListSecondaryColor'] as String?,
+      assignedUserId: (json['assignedUserId'] as num?)?.toInt(),
+      assignedUserName: json['assignedUserName'] as String?,
+    );
 
-Map<String, dynamic> _$$UpcomingTaskOccurrenceResponseImplToJson(
-        _$UpcomingTaskOccurrenceResponseImpl instance) =>
+Map<String, dynamic> _$UpcomingTaskOccurrenceResponseToJson(
+        _UpcomingTaskOccurrenceResponse instance) =>
     <String, dynamic>{
       'occurrenceId': instance.occurrenceId,
       'taskInstanceId': instance.taskInstanceId,

@@ -19,7 +19,7 @@ class TaskScheduleConverter implements JsonConverter<TaskSchedule, Map<String, d
 }
 
 @freezed
-class TaskResponse with _$TaskResponse {
+abstract class TaskResponse with _$TaskResponse {
   const factory TaskResponse({
     required int id,
     required String name,
@@ -45,7 +45,7 @@ class TaskResponse with _$TaskResponse {
 }
 
 @freezed
-class CreateTaskRequest with _$CreateTaskRequest {
+abstract class CreateTaskRequest with _$CreateTaskRequest {
   const factory CreateTaskRequest({
     required String name,
     String? description,
@@ -65,7 +65,7 @@ class CreateTaskRequest with _$CreateTaskRequest {
 }
 
 @freezed
-class UpdateTaskRequest with _$UpdateTaskRequest {
+abstract class UpdateTaskRequest with _$UpdateTaskRequest {
   const factory UpdateTaskRequest({
     String? name,
     String? description,

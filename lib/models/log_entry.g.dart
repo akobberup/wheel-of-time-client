@@ -6,8 +6,7 @@ part of 'log_entry.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$LogEntryImpl _$$LogEntryImplFromJson(Map<String, dynamic> json) =>
-    _$LogEntryImpl(
+_LogEntry _$LogEntryFromJson(Map<String, dynamic> json) => _LogEntry(
       level: $enumDecode(_$LogLevelEnumMap, json['level']),
       message: json['message'] as String,
       timestamp: json['timestamp'] as String,
@@ -19,8 +18,7 @@ _$LogEntryImpl _$$LogEntryImplFromJson(Map<String, dynamic> json) =>
       errorType: json['errorType'] as String?,
     );
 
-Map<String, dynamic> _$$LogEntryImplToJson(_$LogEntryImpl instance) =>
-    <String, dynamic>{
+Map<String, dynamic> _$LogEntryToJson(_LogEntry instance) => <String, dynamic>{
       'level': _$LogLevelEnumMap[instance.level]!,
       'message': instance.message,
       'timestamp': instance.timestamp,

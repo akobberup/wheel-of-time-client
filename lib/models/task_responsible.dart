@@ -20,7 +20,7 @@ enum ResponsibleStrategy {
 
 /// Response DTO for en enkelt ansvarlig bruger på en task.
 @freezed
-class TaskResponsibleResponse with _$TaskResponsibleResponse {
+abstract class TaskResponsibleResponse with _$TaskResponsibleResponse {
   const factory TaskResponsibleResponse({
     /// TaskResponsible entitetens unikke ID.
     required int id,
@@ -44,7 +44,7 @@ class TaskResponsibleResponse with _$TaskResponsibleResponse {
 
 /// Response DTO for ansvarlig-konfiguration på en task.
 @freezed
-class TaskResponsibleConfigResponse with _$TaskResponsibleConfigResponse {
+abstract class TaskResponsibleConfigResponse with _$TaskResponsibleConfigResponse {
   const factory TaskResponsibleConfigResponse({
     /// Konfigurationens unikke ID.
     required int id,
@@ -68,7 +68,7 @@ class TaskResponsibleConfigResponse with _$TaskResponsibleConfigResponse {
 
 /// Request DTO til konfiguration af ansvarlige på en task.
 @freezed
-class TaskResponsibleConfigRequest with _$TaskResponsibleConfigRequest {
+abstract class TaskResponsibleConfigRequest with _$TaskResponsibleConfigRequest {
   const factory TaskResponsibleConfigRequest({
     /// Strategi for tildeling af ansvarlige.
     required ResponsibleStrategy strategy,

@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'vacation_period.dart';
@@ -9,113 +9,77 @@ part of 'vacation_period.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-VacationPeriodResponse _$VacationPeriodResponseFromJson(
-    Map<String, dynamic> json) {
-  return _VacationPeriodResponse.fromJson(json);
-}
 
 /// @nodoc
 mixin _$VacationPeriodResponse {
-  int get id => throw _privateConstructorUsedError;
-  int get userId => throw _privateConstructorUsedError;
-  String get name => throw _privateConstructorUsedError;
-  DateTime get startDate => throw _privateConstructorUsedError;
-  DateTime get endDate => throw _privateConstructorUsedError;
-
-  /// Serializes this VacationPeriodResponse to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  int get id;
+  int get userId;
+  String get name;
+  DateTime get startDate;
+  DateTime get endDate;
 
   /// Create a copy of VacationPeriodResponse
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
-  $VacationPeriodResponseCopyWith<VacationPeriodResponse> get copyWith =>
-      throw _privateConstructorUsedError;
-}
-
-/// @nodoc
-abstract class $VacationPeriodResponseCopyWith<$Res> {
-  factory $VacationPeriodResponseCopyWith(VacationPeriodResponse value,
-          $Res Function(VacationPeriodResponse) then) =
-      _$VacationPeriodResponseCopyWithImpl<$Res, VacationPeriodResponse>;
-  @useResult
-  $Res call(
-      {int id, int userId, String name, DateTime startDate, DateTime endDate});
-}
-
-/// @nodoc
-class _$VacationPeriodResponseCopyWithImpl<$Res,
-        $Val extends VacationPeriodResponse>
-    implements $VacationPeriodResponseCopyWith<$Res> {
-  _$VacationPeriodResponseCopyWithImpl(this._value, this._then);
-
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
-
-  /// Create a copy of VacationPeriodResponse
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
+  $VacationPeriodResponseCopyWith<VacationPeriodResponse> get copyWith =>
+      _$VacationPeriodResponseCopyWithImpl<VacationPeriodResponse>(
+          this as VacationPeriodResponse, _$identity);
+
+  /// Serializes this VacationPeriodResponse to a JSON map.
+  Map<String, dynamic> toJson();
+
   @override
-  $Res call({
-    Object? id = null,
-    Object? userId = null,
-    Object? name = null,
-    Object? startDate = null,
-    Object? endDate = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      userId: null == userId
-          ? _value.userId
-          : userId // ignore: cast_nullable_to_non_nullable
-              as int,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      startDate: null == startDate
-          ? _value.startDate
-          : startDate // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      endDate: null == endDate
-          ? _value.endDate
-          : endDate // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-    ) as $Val);
+  bool operator ==(Object other) {
+    final _this = this as VacationPeriodResponse;
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is VacationPeriodResponse &&
+            (identical(other.id, _this.id) || other.id == _this.id) &&
+            (identical(other.userId, _this.userId) ||
+                other.userId == _this.userId) &&
+            (identical(other.name, _this.name) || other.name == _this.name) &&
+            (identical(other.startDate, _this.startDate) ||
+                other.startDate == _this.startDate) &&
+            (identical(other.endDate, _this.endDate) ||
+                other.endDate == _this.endDate));
+  }
+
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  int get hashCode {
+    final _this = this as VacationPeriodResponse;
+    return Object.hash(runtimeType, _this.id, _this.userId, _this.name,
+        _this.startDate, _this.endDate);
+  }
+
+  @override
+  String toString() {
+    final _this = this as VacationPeriodResponse;
+    return 'VacationPeriodResponse(id: ${_this.id}, userId: ${_this.userId}, name: ${_this.name}, startDate: ${_this.startDate}, endDate: ${_this.endDate})';
   }
 }
 
 /// @nodoc
-abstract class _$$VacationPeriodResponseImplCopyWith<$Res>
-    implements $VacationPeriodResponseCopyWith<$Res> {
-  factory _$$VacationPeriodResponseImplCopyWith(
-          _$VacationPeriodResponseImpl value,
-          $Res Function(_$VacationPeriodResponseImpl) then) =
-      __$$VacationPeriodResponseImplCopyWithImpl<$Res>;
-  @override
+abstract mixin class $VacationPeriodResponseCopyWith<$Res> {
+  factory $VacationPeriodResponseCopyWith(VacationPeriodResponse value,
+          $Res Function(VacationPeriodResponse) _then) =
+      _$VacationPeriodResponseCopyWithImpl;
   @useResult
   $Res call(
       {int id, int userId, String name, DateTime startDate, DateTime endDate});
 }
 
 /// @nodoc
-class __$$VacationPeriodResponseImplCopyWithImpl<$Res>
-    extends _$VacationPeriodResponseCopyWithImpl<$Res,
-        _$VacationPeriodResponseImpl>
-    implements _$$VacationPeriodResponseImplCopyWith<$Res> {
-  __$$VacationPeriodResponseImplCopyWithImpl(
-      _$VacationPeriodResponseImpl _value,
-      $Res Function(_$VacationPeriodResponseImpl) _then)
-      : super(_value, _then);
+class _$VacationPeriodResponseCopyWithImpl<$Res>
+    implements $VacationPeriodResponseCopyWith<$Res> {
+  _$VacationPeriodResponseCopyWithImpl(this._self, this._then);
+
+  final VacationPeriodResponse _self;
+  final $Res Function(VacationPeriodResponse) _then;
 
   /// Create a copy of VacationPeriodResponse
   /// with the given fields replaced by the non-null parameter values.
@@ -128,43 +92,208 @@ class __$$VacationPeriodResponseImplCopyWithImpl<$Res>
     Object? startDate = null,
     Object? endDate = null,
   }) {
-    return _then(_$VacationPeriodResponseImpl(
+    return _then(VacationPeriodResponse(
       id: null == id
-          ? _value.id
+          ? _self.id
           : id // ignore: cast_nullable_to_non_nullable
               as int,
       userId: null == userId
-          ? _value.userId
+          ? _self.userId
           : userId // ignore: cast_nullable_to_non_nullable
               as int,
       name: null == name
-          ? _value.name
+          ? _self.name
           : name // ignore: cast_nullable_to_non_nullable
               as String,
       startDate: null == startDate
-          ? _value.startDate
+          ? _self.startDate
           : startDate // ignore: cast_nullable_to_non_nullable
               as DateTime,
       endDate: null == endDate
-          ? _value.endDate
+          ? _self.endDate
           : endDate // ignore: cast_nullable_to_non_nullable
               as DateTime,
     ));
   }
 }
 
+/// Adds pattern-matching-related methods to [VacationPeriodResponse].
+extension VacationPeriodResponsePatterns on VacationPeriodResponse {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_VacationPeriodResponse value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _VacationPeriodResponse() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_VacationPeriodResponse value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _VacationPeriodResponse():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_VacationPeriodResponse value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _VacationPeriodResponse() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(int id, int userId, String name, DateTime startDate,
+            DateTime endDate)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _VacationPeriodResponse() when $default != null:
+        return $default(
+            _that.id, _that.userId, _that.name, _that.startDate, _that.endDate);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(int id, int userId, String name, DateTime startDate,
+            DateTime endDate)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _VacationPeriodResponse():
+        return $default(
+            _that.id, _that.userId, _that.name, _that.startDate, _that.endDate);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(int id, int userId, String name, DateTime startDate,
+            DateTime endDate)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _VacationPeriodResponse() when $default != null:
+        return $default(
+            _that.id, _that.userId, _that.name, _that.startDate, _that.endDate);
+      case _:
+        return null;
+    }
+  }
+}
+
 /// @nodoc
 @JsonSerializable()
-class _$VacationPeriodResponseImpl implements _VacationPeriodResponse {
-  const _$VacationPeriodResponseImpl(
+class _VacationPeriodResponse implements VacationPeriodResponse {
+  const _VacationPeriodResponse(
       {required this.id,
       required this.userId,
       required this.name,
       required this.startDate,
       required this.endDate});
-
-  factory _$VacationPeriodResponseImpl.fromJson(Map<String, dynamic> json) =>
-      _$$VacationPeriodResponseImplFromJson(json);
+  factory _VacationPeriodResponse.fromJson(Map<String, dynamic> json) =>
+      _$VacationPeriodResponseFromJson(json);
 
   @override
   final int id;
@@ -177,16 +306,27 @@ class _$VacationPeriodResponseImpl implements _VacationPeriodResponse {
   @override
   final DateTime endDate;
 
+  /// Create a copy of VacationPeriodResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  String toString() {
-    return 'VacationPeriodResponse(id: $id, userId: $userId, name: $name, startDate: $startDate, endDate: $endDate)';
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @pragma('vm:prefer-inline')
+  _$VacationPeriodResponseCopyWith<_VacationPeriodResponse> get copyWith =>
+      __$VacationPeriodResponseCopyWithImpl<_VacationPeriodResponse>(
+          this, _$identity);
+
+  @override
+  Map<String, dynamic> toJson() {
+    return _$VacationPeriodResponseToJson(
+      this,
+    );
   }
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$VacationPeriodResponseImpl &&
+            other is _VacationPeriodResponse &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.userId, userId) || other.userId == userId) &&
             (identical(other.name, name) || other.name == name) &&
@@ -197,167 +337,66 @@ class _$VacationPeriodResponseImpl implements _VacationPeriodResponse {
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode =>
-      Object.hash(runtimeType, id, userId, name, startDate, endDate);
-
-  /// Create a copy of VacationPeriodResponse
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$VacationPeriodResponseImplCopyWith<_$VacationPeriodResponseImpl>
-      get copyWith => __$$VacationPeriodResponseImplCopyWithImpl<
-          _$VacationPeriodResponseImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$VacationPeriodResponseImplToJson(
-      this,
-    );
+  int get hashCode {
+    return Object.hash(runtimeType, id, userId, name, startDate, endDate);
   }
-}
-
-abstract class _VacationPeriodResponse implements VacationPeriodResponse {
-  const factory _VacationPeriodResponse(
-      {required final int id,
-      required final int userId,
-      required final String name,
-      required final DateTime startDate,
-      required final DateTime endDate}) = _$VacationPeriodResponseImpl;
-
-  factory _VacationPeriodResponse.fromJson(Map<String, dynamic> json) =
-      _$VacationPeriodResponseImpl.fromJson;
 
   @override
-  int get id;
-  @override
-  int get userId;
-  @override
-  String get name;
-  @override
-  DateTime get startDate;
-  @override
-  DateTime get endDate;
-
-  /// Create a copy of VacationPeriodResponse
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$VacationPeriodResponseImplCopyWith<_$VacationPeriodResponseImpl>
-      get copyWith => throw _privateConstructorUsedError;
-}
-
-CreateVacationPeriodRequest _$CreateVacationPeriodRequestFromJson(
-    Map<String, dynamic> json) {
-  return _CreateVacationPeriodRequest.fromJson(json);
-}
-
-/// @nodoc
-mixin _$CreateVacationPeriodRequest {
-  String get name => throw _privateConstructorUsedError;
-  DateTime get startDate => throw _privateConstructorUsedError;
-  DateTime get endDate => throw _privateConstructorUsedError;
-
-  /// Serializes this CreateVacationPeriodRequest to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-
-  /// Create a copy of CreateVacationPeriodRequest
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $CreateVacationPeriodRequestCopyWith<CreateVacationPeriodRequest>
-      get copyWith => throw _privateConstructorUsedError;
-}
-
-/// @nodoc
-abstract class $CreateVacationPeriodRequestCopyWith<$Res> {
-  factory $CreateVacationPeriodRequestCopyWith(
-          CreateVacationPeriodRequest value,
-          $Res Function(CreateVacationPeriodRequest) then) =
-      _$CreateVacationPeriodRequestCopyWithImpl<$Res,
-          CreateVacationPeriodRequest>;
-  @useResult
-  $Res call({String name, DateTime startDate, DateTime endDate});
-}
-
-/// @nodoc
-class _$CreateVacationPeriodRequestCopyWithImpl<$Res,
-        $Val extends CreateVacationPeriodRequest>
-    implements $CreateVacationPeriodRequestCopyWith<$Res> {
-  _$CreateVacationPeriodRequestCopyWithImpl(this._value, this._then);
-
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
-
-  /// Create a copy of CreateVacationPeriodRequest
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? name = null,
-    Object? startDate = null,
-    Object? endDate = null,
-  }) {
-    return _then(_value.copyWith(
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      startDate: null == startDate
-          ? _value.startDate
-          : startDate // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      endDate: null == endDate
-          ? _value.endDate
-          : endDate // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-    ) as $Val);
+  String toString() {
+    return 'VacationPeriodResponse(id: $id, userId: $userId, name: $name, startDate: $startDate, endDate: $endDate)';
   }
 }
 
 /// @nodoc
-abstract class _$$CreateVacationPeriodRequestImplCopyWith<$Res>
-    implements $CreateVacationPeriodRequestCopyWith<$Res> {
-  factory _$$CreateVacationPeriodRequestImplCopyWith(
-          _$CreateVacationPeriodRequestImpl value,
-          $Res Function(_$CreateVacationPeriodRequestImpl) then) =
-      __$$CreateVacationPeriodRequestImplCopyWithImpl<$Res>;
+abstract mixin class _$VacationPeriodResponseCopyWith<$Res>
+    implements $VacationPeriodResponseCopyWith<$Res> {
+  factory _$VacationPeriodResponseCopyWith(_VacationPeriodResponse value,
+          $Res Function(_VacationPeriodResponse) _then) =
+      __$VacationPeriodResponseCopyWithImpl;
   @override
   @useResult
-  $Res call({String name, DateTime startDate, DateTime endDate});
+  $Res call(
+      {int id, int userId, String name, DateTime startDate, DateTime endDate});
 }
 
 /// @nodoc
-class __$$CreateVacationPeriodRequestImplCopyWithImpl<$Res>
-    extends _$CreateVacationPeriodRequestCopyWithImpl<$Res,
-        _$CreateVacationPeriodRequestImpl>
-    implements _$$CreateVacationPeriodRequestImplCopyWith<$Res> {
-  __$$CreateVacationPeriodRequestImplCopyWithImpl(
-      _$CreateVacationPeriodRequestImpl _value,
-      $Res Function(_$CreateVacationPeriodRequestImpl) _then)
-      : super(_value, _then);
+class __$VacationPeriodResponseCopyWithImpl<$Res>
+    implements _$VacationPeriodResponseCopyWith<$Res> {
+  __$VacationPeriodResponseCopyWithImpl(this._self, this._then);
 
-  /// Create a copy of CreateVacationPeriodRequest
+  final _VacationPeriodResponse _self;
+  final $Res Function(_VacationPeriodResponse) _then;
+
+  /// Create a copy of VacationPeriodResponse
   /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
   @override
+  @pragma('vm:prefer-inline')
   $Res call({
+    Object? id = null,
+    Object? userId = null,
     Object? name = null,
     Object? startDate = null,
     Object? endDate = null,
   }) {
-    return _then(_$CreateVacationPeriodRequestImpl(
+    return _then(_VacationPeriodResponse(
+      id: null == id
+          ? _self.id
+          : id // ignore: cast_nullable_to_non_nullable
+              as int,
+      userId: null == userId
+          ? _self.userId
+          : userId // ignore: cast_nullable_to_non_nullable
+              as int,
       name: null == name
-          ? _value.name
+          ? _self.name
           : name // ignore: cast_nullable_to_non_nullable
               as String,
       startDate: null == startDate
-          ? _value.startDate
+          ? _self.startDate
           : startDate // ignore: cast_nullable_to_non_nullable
               as DateTime,
       endDate: null == endDate
-          ? _value.endDate
+          ? _self.endDate
           : endDate // ignore: cast_nullable_to_non_nullable
               as DateTime,
     ));
@@ -365,15 +404,261 @@ class __$$CreateVacationPeriodRequestImplCopyWithImpl<$Res>
 }
 
 /// @nodoc
-@JsonSerializable()
-class _$CreateVacationPeriodRequestImpl
-    implements _CreateVacationPeriodRequest {
-  const _$CreateVacationPeriodRequestImpl(
-      {required this.name, required this.startDate, required this.endDate});
+mixin _$CreateVacationPeriodRequest {
+  String get name;
+  DateTime get startDate;
+  DateTime get endDate;
 
-  factory _$CreateVacationPeriodRequestImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$CreateVacationPeriodRequestImplFromJson(json);
+  /// Create a copy of CreateVacationPeriodRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @pragma('vm:prefer-inline')
+  $CreateVacationPeriodRequestCopyWith<CreateVacationPeriodRequest>
+      get copyWith => _$CreateVacationPeriodRequestCopyWithImpl<
+              CreateVacationPeriodRequest>(
+          this as CreateVacationPeriodRequest, _$identity);
+
+  /// Serializes this CreateVacationPeriodRequest to a JSON map.
+  Map<String, dynamic> toJson();
+
+  @override
+  bool operator ==(Object other) {
+    final _this = this as CreateVacationPeriodRequest;
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is CreateVacationPeriodRequest &&
+            (identical(other.name, _this.name) || other.name == _this.name) &&
+            (identical(other.startDate, _this.startDate) ||
+                other.startDate == _this.startDate) &&
+            (identical(other.endDate, _this.endDate) ||
+                other.endDate == _this.endDate));
+  }
+
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  int get hashCode {
+    final _this = this as CreateVacationPeriodRequest;
+    return Object.hash(runtimeType, _this.name, _this.startDate, _this.endDate);
+  }
+
+  @override
+  String toString() {
+    final _this = this as CreateVacationPeriodRequest;
+    return 'CreateVacationPeriodRequest(name: ${_this.name}, startDate: ${_this.startDate}, endDate: ${_this.endDate})';
+  }
+}
+
+/// @nodoc
+abstract mixin class $CreateVacationPeriodRequestCopyWith<$Res> {
+  factory $CreateVacationPeriodRequestCopyWith(
+          CreateVacationPeriodRequest value,
+          $Res Function(CreateVacationPeriodRequest) _then) =
+      _$CreateVacationPeriodRequestCopyWithImpl;
+  @useResult
+  $Res call({String name, DateTime startDate, DateTime endDate});
+}
+
+/// @nodoc
+class _$CreateVacationPeriodRequestCopyWithImpl<$Res>
+    implements $CreateVacationPeriodRequestCopyWith<$Res> {
+  _$CreateVacationPeriodRequestCopyWithImpl(this._self, this._then);
+
+  final CreateVacationPeriodRequest _self;
+  final $Res Function(CreateVacationPeriodRequest) _then;
+
+  /// Create a copy of CreateVacationPeriodRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? name = null,
+    Object? startDate = null,
+    Object? endDate = null,
+  }) {
+    return _then(CreateVacationPeriodRequest(
+      name: null == name
+          ? _self.name
+          : name // ignore: cast_nullable_to_non_nullable
+              as String,
+      startDate: null == startDate
+          ? _self.startDate
+          : startDate // ignore: cast_nullable_to_non_nullable
+              as DateTime,
+      endDate: null == endDate
+          ? _self.endDate
+          : endDate // ignore: cast_nullable_to_non_nullable
+              as DateTime,
+    ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [CreateVacationPeriodRequest].
+extension CreateVacationPeriodRequestPatterns on CreateVacationPeriodRequest {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_CreateVacationPeriodRequest value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _CreateVacationPeriodRequest() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_CreateVacationPeriodRequest value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CreateVacationPeriodRequest():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_CreateVacationPeriodRequest value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CreateVacationPeriodRequest() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(String name, DateTime startDate, DateTime endDate)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _CreateVacationPeriodRequest() when $default != null:
+        return $default(_that.name, _that.startDate, _that.endDate);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(String name, DateTime startDate, DateTime endDate)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CreateVacationPeriodRequest():
+        return $default(_that.name, _that.startDate, _that.endDate);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(String name, DateTime startDate, DateTime endDate)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CreateVacationPeriodRequest() when $default != null:
+        return $default(_that.name, _that.startDate, _that.endDate);
+      case _:
+        return null;
+    }
+  }
+}
+
+/// @nodoc
+@JsonSerializable()
+class _CreateVacationPeriodRequest implements CreateVacationPeriodRequest {
+  const _CreateVacationPeriodRequest(
+      {required this.name, required this.startDate, required this.endDate});
+  factory _CreateVacationPeriodRequest.fromJson(Map<String, dynamic> json) =>
+      _$CreateVacationPeriodRequestFromJson(json);
 
   @override
   final String name;
@@ -382,16 +667,27 @@ class _$CreateVacationPeriodRequestImpl
   @override
   final DateTime endDate;
 
+  /// Create a copy of CreateVacationPeriodRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  String toString() {
-    return 'CreateVacationPeriodRequest(name: $name, startDate: $startDate, endDate: $endDate)';
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @pragma('vm:prefer-inline')
+  _$CreateVacationPeriodRequestCopyWith<_CreateVacationPeriodRequest>
+      get copyWith => __$CreateVacationPeriodRequestCopyWithImpl<
+          _CreateVacationPeriodRequest>(this, _$identity);
+
+  @override
+  Map<String, dynamic> toJson() {
+    return _$CreateVacationPeriodRequestToJson(
+      this,
+    );
   }
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$CreateVacationPeriodRequestImpl &&
+            other is _CreateVacationPeriodRequest &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.startDate, startDate) ||
                 other.startDate == startDate) &&
@@ -400,140 +696,124 @@ class _$CreateVacationPeriodRequestImpl
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode => Object.hash(runtimeType, name, startDate, endDate);
-
-  /// Create a copy of CreateVacationPeriodRequest
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CreateVacationPeriodRequestImplCopyWith<_$CreateVacationPeriodRequestImpl>
-      get copyWith => __$$CreateVacationPeriodRequestImplCopyWithImpl<
-          _$CreateVacationPeriodRequestImpl>(this, _$identity);
+  int get hashCode {
+    return Object.hash(runtimeType, name, startDate, endDate);
+  }
 
   @override
-  Map<String, dynamic> toJson() {
-    return _$$CreateVacationPeriodRequestImplToJson(
-      this,
-    );
+  String toString() {
+    return 'CreateVacationPeriodRequest(name: $name, startDate: $startDate, endDate: $endDate)';
   }
 }
 
-abstract class _CreateVacationPeriodRequest
-    implements CreateVacationPeriodRequest {
-  const factory _CreateVacationPeriodRequest(
-      {required final String name,
-      required final DateTime startDate,
-      required final DateTime endDate}) = _$CreateVacationPeriodRequestImpl;
+/// @nodoc
+abstract mixin class _$CreateVacationPeriodRequestCopyWith<$Res>
+    implements $CreateVacationPeriodRequestCopyWith<$Res> {
+  factory _$CreateVacationPeriodRequestCopyWith(
+          _CreateVacationPeriodRequest value,
+          $Res Function(_CreateVacationPeriodRequest) _then) =
+      __$CreateVacationPeriodRequestCopyWithImpl;
+  @override
+  @useResult
+  $Res call({String name, DateTime startDate, DateTime endDate});
+}
 
-  factory _CreateVacationPeriodRequest.fromJson(Map<String, dynamic> json) =
-      _$CreateVacationPeriodRequestImpl.fromJson;
+/// @nodoc
+class __$CreateVacationPeriodRequestCopyWithImpl<$Res>
+    implements _$CreateVacationPeriodRequestCopyWith<$Res> {
+  __$CreateVacationPeriodRequestCopyWithImpl(this._self, this._then);
 
-  @override
-  String get name;
-  @override
-  DateTime get startDate;
-  @override
-  DateTime get endDate;
+  final _CreateVacationPeriodRequest _self;
+  final $Res Function(_CreateVacationPeriodRequest) _then;
 
   /// Create a copy of CreateVacationPeriodRequest
   /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$CreateVacationPeriodRequestImplCopyWith<_$CreateVacationPeriodRequestImpl>
-      get copyWith => throw _privateConstructorUsedError;
-}
-
-UpdateVacationPeriodRequest _$UpdateVacationPeriodRequestFromJson(
-    Map<String, dynamic> json) {
-  return _UpdateVacationPeriodRequest.fromJson(json);
+  @pragma('vm:prefer-inline')
+  $Res call({
+    Object? name = null,
+    Object? startDate = null,
+    Object? endDate = null,
+  }) {
+    return _then(_CreateVacationPeriodRequest(
+      name: null == name
+          ? _self.name
+          : name // ignore: cast_nullable_to_non_nullable
+              as String,
+      startDate: null == startDate
+          ? _self.startDate
+          : startDate // ignore: cast_nullable_to_non_nullable
+              as DateTime,
+      endDate: null == endDate
+          ? _self.endDate
+          : endDate // ignore: cast_nullable_to_non_nullable
+              as DateTime,
+    ));
+  }
 }
 
 /// @nodoc
 mixin _$UpdateVacationPeriodRequest {
-  String? get name => throw _privateConstructorUsedError;
-  DateTime? get startDate => throw _privateConstructorUsedError;
-  DateTime? get endDate => throw _privateConstructorUsedError;
-
-  /// Serializes this UpdateVacationPeriodRequest to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  String? get name;
+  DateTime? get startDate;
+  DateTime? get endDate;
 
   /// Create a copy of UpdateVacationPeriodRequest
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
-  $UpdateVacationPeriodRequestCopyWith<UpdateVacationPeriodRequest>
-      get copyWith => throw _privateConstructorUsedError;
-}
-
-/// @nodoc
-abstract class $UpdateVacationPeriodRequestCopyWith<$Res> {
-  factory $UpdateVacationPeriodRequestCopyWith(
-          UpdateVacationPeriodRequest value,
-          $Res Function(UpdateVacationPeriodRequest) then) =
-      _$UpdateVacationPeriodRequestCopyWithImpl<$Res,
-          UpdateVacationPeriodRequest>;
-  @useResult
-  $Res call({String? name, DateTime? startDate, DateTime? endDate});
-}
-
-/// @nodoc
-class _$UpdateVacationPeriodRequestCopyWithImpl<$Res,
-        $Val extends UpdateVacationPeriodRequest>
-    implements $UpdateVacationPeriodRequestCopyWith<$Res> {
-  _$UpdateVacationPeriodRequestCopyWithImpl(this._value, this._then);
-
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
-
-  /// Create a copy of UpdateVacationPeriodRequest
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
+  $UpdateVacationPeriodRequestCopyWith<UpdateVacationPeriodRequest>
+      get copyWith => _$UpdateVacationPeriodRequestCopyWithImpl<
+              UpdateVacationPeriodRequest>(
+          this as UpdateVacationPeriodRequest, _$identity);
+
+  /// Serializes this UpdateVacationPeriodRequest to a JSON map.
+  Map<String, dynamic> toJson();
+
   @override
-  $Res call({
-    Object? name = freezed,
-    Object? startDate = freezed,
-    Object? endDate = freezed,
-  }) {
-    return _then(_value.copyWith(
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      startDate: freezed == startDate
-          ? _value.startDate
-          : startDate // ignore: cast_nullable_to_non_nullable
-              as DateTime?,
-      endDate: freezed == endDate
-          ? _value.endDate
-          : endDate // ignore: cast_nullable_to_non_nullable
-              as DateTime?,
-    ) as $Val);
+  bool operator ==(Object other) {
+    final _this = this as UpdateVacationPeriodRequest;
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is UpdateVacationPeriodRequest &&
+            (identical(other.name, _this.name) || other.name == _this.name) &&
+            (identical(other.startDate, _this.startDate) ||
+                other.startDate == _this.startDate) &&
+            (identical(other.endDate, _this.endDate) ||
+                other.endDate == _this.endDate));
+  }
+
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  int get hashCode {
+    final _this = this as UpdateVacationPeriodRequest;
+    return Object.hash(runtimeType, _this.name, _this.startDate, _this.endDate);
+  }
+
+  @override
+  String toString() {
+    final _this = this as UpdateVacationPeriodRequest;
+    return 'UpdateVacationPeriodRequest(name: ${_this.name}, startDate: ${_this.startDate}, endDate: ${_this.endDate})';
   }
 }
 
 /// @nodoc
-abstract class _$$UpdateVacationPeriodRequestImplCopyWith<$Res>
-    implements $UpdateVacationPeriodRequestCopyWith<$Res> {
-  factory _$$UpdateVacationPeriodRequestImplCopyWith(
-          _$UpdateVacationPeriodRequestImpl value,
-          $Res Function(_$UpdateVacationPeriodRequestImpl) then) =
-      __$$UpdateVacationPeriodRequestImplCopyWithImpl<$Res>;
-  @override
+abstract mixin class $UpdateVacationPeriodRequestCopyWith<$Res> {
+  factory $UpdateVacationPeriodRequestCopyWith(
+          UpdateVacationPeriodRequest value,
+          $Res Function(UpdateVacationPeriodRequest) _then) =
+      _$UpdateVacationPeriodRequestCopyWithImpl;
   @useResult
   $Res call({String? name, DateTime? startDate, DateTime? endDate});
 }
 
 /// @nodoc
-class __$$UpdateVacationPeriodRequestImplCopyWithImpl<$Res>
-    extends _$UpdateVacationPeriodRequestCopyWithImpl<$Res,
-        _$UpdateVacationPeriodRequestImpl>
-    implements _$$UpdateVacationPeriodRequestImplCopyWith<$Res> {
-  __$$UpdateVacationPeriodRequestImplCopyWithImpl(
-      _$UpdateVacationPeriodRequestImpl _value,
-      $Res Function(_$UpdateVacationPeriodRequestImpl) _then)
-      : super(_value, _then);
+class _$UpdateVacationPeriodRequestCopyWithImpl<$Res>
+    implements $UpdateVacationPeriodRequestCopyWith<$Res> {
+  _$UpdateVacationPeriodRequestCopyWithImpl(this._self, this._then);
+
+  final UpdateVacationPeriodRequest _self;
+  final $Res Function(UpdateVacationPeriodRequest) _then;
 
   /// Create a copy of UpdateVacationPeriodRequest
   /// with the given fields replaced by the non-null parameter values.
@@ -544,33 +824,189 @@ class __$$UpdateVacationPeriodRequestImplCopyWithImpl<$Res>
     Object? startDate = freezed,
     Object? endDate = freezed,
   }) {
-    return _then(_$UpdateVacationPeriodRequestImpl(
+    return _then(UpdateVacationPeriodRequest(
       name: freezed == name
-          ? _value.name
+          ? _self.name
           : name // ignore: cast_nullable_to_non_nullable
               as String?,
       startDate: freezed == startDate
-          ? _value.startDate
+          ? _self.startDate
           : startDate // ignore: cast_nullable_to_non_nullable
               as DateTime?,
       endDate: freezed == endDate
-          ? _value.endDate
+          ? _self.endDate
           : endDate // ignore: cast_nullable_to_non_nullable
               as DateTime?,
     ));
   }
 }
 
+/// Adds pattern-matching-related methods to [UpdateVacationPeriodRequest].
+extension UpdateVacationPeriodRequestPatterns on UpdateVacationPeriodRequest {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_UpdateVacationPeriodRequest value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _UpdateVacationPeriodRequest() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_UpdateVacationPeriodRequest value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UpdateVacationPeriodRequest():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_UpdateVacationPeriodRequest value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UpdateVacationPeriodRequest() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(String? name, DateTime? startDate, DateTime? endDate)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _UpdateVacationPeriodRequest() when $default != null:
+        return $default(_that.name, _that.startDate, _that.endDate);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(String? name, DateTime? startDate, DateTime? endDate)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UpdateVacationPeriodRequest():
+        return $default(_that.name, _that.startDate, _that.endDate);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(String? name, DateTime? startDate, DateTime? endDate)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UpdateVacationPeriodRequest() when $default != null:
+        return $default(_that.name, _that.startDate, _that.endDate);
+      case _:
+        return null;
+    }
+  }
+}
+
 /// @nodoc
 @JsonSerializable()
-class _$UpdateVacationPeriodRequestImpl
-    implements _UpdateVacationPeriodRequest {
-  const _$UpdateVacationPeriodRequestImpl(
-      {this.name, this.startDate, this.endDate});
-
-  factory _$UpdateVacationPeriodRequestImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$UpdateVacationPeriodRequestImplFromJson(json);
+class _UpdateVacationPeriodRequest implements UpdateVacationPeriodRequest {
+  const _UpdateVacationPeriodRequest({this.name, this.startDate, this.endDate});
+  factory _UpdateVacationPeriodRequest.fromJson(Map<String, dynamic> json) =>
+      _$UpdateVacationPeriodRequestFromJson(json);
 
   @override
   final String? name;
@@ -579,16 +1015,27 @@ class _$UpdateVacationPeriodRequestImpl
   @override
   final DateTime? endDate;
 
+  /// Create a copy of UpdateVacationPeriodRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  String toString() {
-    return 'UpdateVacationPeriodRequest(name: $name, startDate: $startDate, endDate: $endDate)';
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @pragma('vm:prefer-inline')
+  _$UpdateVacationPeriodRequestCopyWith<_UpdateVacationPeriodRequest>
+      get copyWith => __$UpdateVacationPeriodRequestCopyWithImpl<
+          _UpdateVacationPeriodRequest>(this, _$identity);
+
+  @override
+  Map<String, dynamic> toJson() {
+    return _$UpdateVacationPeriodRequestToJson(
+      this,
+    );
   }
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$UpdateVacationPeriodRequestImpl &&
+            other is _UpdateVacationPeriodRequest &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.startDate, startDate) ||
                 other.startDate == startDate) &&
@@ -597,46 +1044,60 @@ class _$UpdateVacationPeriodRequestImpl
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode => Object.hash(runtimeType, name, startDate, endDate);
-
-  /// Create a copy of UpdateVacationPeriodRequest
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$UpdateVacationPeriodRequestImplCopyWith<_$UpdateVacationPeriodRequestImpl>
-      get copyWith => __$$UpdateVacationPeriodRequestImplCopyWithImpl<
-          _$UpdateVacationPeriodRequestImpl>(this, _$identity);
+  int get hashCode {
+    return Object.hash(runtimeType, name, startDate, endDate);
+  }
 
   @override
-  Map<String, dynamic> toJson() {
-    return _$$UpdateVacationPeriodRequestImplToJson(
-      this,
-    );
+  String toString() {
+    return 'UpdateVacationPeriodRequest(name: $name, startDate: $startDate, endDate: $endDate)';
   }
 }
 
-abstract class _UpdateVacationPeriodRequest
-    implements UpdateVacationPeriodRequest {
-  const factory _UpdateVacationPeriodRequest(
-      {final String? name,
-      final DateTime? startDate,
-      final DateTime? endDate}) = _$UpdateVacationPeriodRequestImpl;
+/// @nodoc
+abstract mixin class _$UpdateVacationPeriodRequestCopyWith<$Res>
+    implements $UpdateVacationPeriodRequestCopyWith<$Res> {
+  factory _$UpdateVacationPeriodRequestCopyWith(
+          _UpdateVacationPeriodRequest value,
+          $Res Function(_UpdateVacationPeriodRequest) _then) =
+      __$UpdateVacationPeriodRequestCopyWithImpl;
+  @override
+  @useResult
+  $Res call({String? name, DateTime? startDate, DateTime? endDate});
+}
 
-  factory _UpdateVacationPeriodRequest.fromJson(Map<String, dynamic> json) =
-      _$UpdateVacationPeriodRequestImpl.fromJson;
+/// @nodoc
+class __$UpdateVacationPeriodRequestCopyWithImpl<$Res>
+    implements _$UpdateVacationPeriodRequestCopyWith<$Res> {
+  __$UpdateVacationPeriodRequestCopyWithImpl(this._self, this._then);
 
-  @override
-  String? get name;
-  @override
-  DateTime? get startDate;
-  @override
-  DateTime? get endDate;
+  final _UpdateVacationPeriodRequest _self;
+  final $Res Function(_UpdateVacationPeriodRequest) _then;
 
   /// Create a copy of UpdateVacationPeriodRequest
   /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$UpdateVacationPeriodRequestImplCopyWith<_$UpdateVacationPeriodRequestImpl>
-      get copyWith => throw _privateConstructorUsedError;
+  @pragma('vm:prefer-inline')
+  $Res call({
+    Object? name = freezed,
+    Object? startDate = freezed,
+    Object? endDate = freezed,
+  }) {
+    return _then(_UpdateVacationPeriodRequest(
+      name: freezed == name
+          ? _self.name
+          : name // ignore: cast_nullable_to_non_nullable
+              as String?,
+      startDate: freezed == startDate
+          ? _self.startDate
+          : startDate // ignore: cast_nullable_to_non_nullable
+              as DateTime?,
+      endDate: freezed == endDate
+          ? _self.endDate
+          : endDate // ignore: cast_nullable_to_non_nullable
+              as DateTime?,
+    ));
+  }
 }
+
+// dart format on

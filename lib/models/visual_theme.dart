@@ -5,7 +5,7 @@ part 'visual_theme.g.dart';
 
 /// Visuelt tema til tasklists med farver til styling.
 @freezed
-class VisualThemeResponse with _$VisualThemeResponse {
+abstract class VisualThemeResponse with _$VisualThemeResponse {
   const factory VisualThemeResponse({
     required int id,
     required String name,

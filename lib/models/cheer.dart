@@ -5,7 +5,7 @@ part 'cheer.g.dart';
 
 /// Model for en cheer-reaktion på en fuldført opgave
 @freezed
-class CheerResponse with _$CheerResponse {
+abstract class CheerResponse with _$CheerResponse {
   const factory CheerResponse({
     required int id,
     required int taskInstanceId,

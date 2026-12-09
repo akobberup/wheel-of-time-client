@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'task_responsible.dart';
@@ -9,122 +9,87 @@ part of 'task_responsible.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-TaskResponsibleResponse _$TaskResponsibleResponseFromJson(
-    Map<String, dynamic> json) {
-  return _TaskResponsibleResponse.fromJson(json);
-}
 
 /// @nodoc
 mixin _$TaskResponsibleResponse {
   /// TaskResponsible entitetens unikke ID.
-  int get id => throw _privateConstructorUsedError;
+  int get id;
 
   /// Brugerens unikke ID.
-  int get userId => throw _privateConstructorUsedError;
+  int get userId;
 
   /// Brugerens visningsnavn.
-  String get userName => throw _privateConstructorUsedError;
+  String get userName;
 
   /// Brugerens email-adresse.
-  String get userEmail => throw _privateConstructorUsedError;
+  String get userEmail;
 
   /// Placering i rotationsrækkefølgen (0-baseret).
-  int get sortOrder => throw _privateConstructorUsedError;
-
-  /// Serializes this TaskResponsibleResponse to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  int get sortOrder;
 
   /// Create a copy of TaskResponsibleResponse
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
-  $TaskResponsibleResponseCopyWith<TaskResponsibleResponse> get copyWith =>
-      throw _privateConstructorUsedError;
-}
-
-/// @nodoc
-abstract class $TaskResponsibleResponseCopyWith<$Res> {
-  factory $TaskResponsibleResponseCopyWith(TaskResponsibleResponse value,
-          $Res Function(TaskResponsibleResponse) then) =
-      _$TaskResponsibleResponseCopyWithImpl<$Res, TaskResponsibleResponse>;
-  @useResult
-  $Res call(
-      {int id, int userId, String userName, String userEmail, int sortOrder});
-}
-
-/// @nodoc
-class _$TaskResponsibleResponseCopyWithImpl<$Res,
-        $Val extends TaskResponsibleResponse>
-    implements $TaskResponsibleResponseCopyWith<$Res> {
-  _$TaskResponsibleResponseCopyWithImpl(this._value, this._then);
-
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
-
-  /// Create a copy of TaskResponsibleResponse
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
+  $TaskResponsibleResponseCopyWith<TaskResponsibleResponse> get copyWith =>
+      _$TaskResponsibleResponseCopyWithImpl<TaskResponsibleResponse>(
+          this as TaskResponsibleResponse, _$identity);
+
+  /// Serializes this TaskResponsibleResponse to a JSON map.
+  Map<String, dynamic> toJson();
+
   @override
-  $Res call({
-    Object? id = null,
-    Object? userId = null,
-    Object? userName = null,
-    Object? userEmail = null,
-    Object? sortOrder = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      userId: null == userId
-          ? _value.userId
-          : userId // ignore: cast_nullable_to_non_nullable
-              as int,
-      userName: null == userName
-          ? _value.userName
-          : userName // ignore: cast_nullable_to_non_nullable
-              as String,
-      userEmail: null == userEmail
-          ? _value.userEmail
-          : userEmail // ignore: cast_nullable_to_non_nullable
-              as String,
-      sortOrder: null == sortOrder
-          ? _value.sortOrder
-          : sortOrder // ignore: cast_nullable_to_non_nullable
-              as int,
-    ) as $Val);
+  bool operator ==(Object other) {
+    final _this = this as TaskResponsibleResponse;
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is TaskResponsibleResponse &&
+            (identical(other.id, _this.id) || other.id == _this.id) &&
+            (identical(other.userId, _this.userId) ||
+                other.userId == _this.userId) &&
+            (identical(other.userName, _this.userName) ||
+                other.userName == _this.userName) &&
+            (identical(other.userEmail, _this.userEmail) ||
+                other.userEmail == _this.userEmail) &&
+            (identical(other.sortOrder, _this.sortOrder) ||
+                other.sortOrder == _this.sortOrder));
+  }
+
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  int get hashCode {
+    final _this = this as TaskResponsibleResponse;
+    return Object.hash(runtimeType, _this.id, _this.userId, _this.userName,
+        _this.userEmail, _this.sortOrder);
+  }
+
+  @override
+  String toString() {
+    final _this = this as TaskResponsibleResponse;
+    return 'TaskResponsibleResponse(id: ${_this.id}, userId: ${_this.userId}, userName: ${_this.userName}, userEmail: ${_this.userEmail}, sortOrder: ${_this.sortOrder})';
   }
 }
 
 /// @nodoc
-abstract class _$$TaskResponsibleResponseImplCopyWith<$Res>
-    implements $TaskResponsibleResponseCopyWith<$Res> {
-  factory _$$TaskResponsibleResponseImplCopyWith(
-          _$TaskResponsibleResponseImpl value,
-          $Res Function(_$TaskResponsibleResponseImpl) then) =
-      __$$TaskResponsibleResponseImplCopyWithImpl<$Res>;
-  @override
+abstract mixin class $TaskResponsibleResponseCopyWith<$Res> {
+  factory $TaskResponsibleResponseCopyWith(TaskResponsibleResponse value,
+          $Res Function(TaskResponsibleResponse) _then) =
+      _$TaskResponsibleResponseCopyWithImpl;
   @useResult
   $Res call(
       {int id, int userId, String userName, String userEmail, int sortOrder});
 }
 
 /// @nodoc
-class __$$TaskResponsibleResponseImplCopyWithImpl<$Res>
-    extends _$TaskResponsibleResponseCopyWithImpl<$Res,
-        _$TaskResponsibleResponseImpl>
-    implements _$$TaskResponsibleResponseImplCopyWith<$Res> {
-  __$$TaskResponsibleResponseImplCopyWithImpl(
-      _$TaskResponsibleResponseImpl _value,
-      $Res Function(_$TaskResponsibleResponseImpl) _then)
-      : super(_value, _then);
+class _$TaskResponsibleResponseCopyWithImpl<$Res>
+    implements $TaskResponsibleResponseCopyWith<$Res> {
+  _$TaskResponsibleResponseCopyWithImpl(this._self, this._then);
+
+  final TaskResponsibleResponse _self;
+  final $Res Function(TaskResponsibleResponse) _then;
 
   /// Create a copy of TaskResponsibleResponse
   /// with the given fields replaced by the non-null parameter values.
@@ -137,43 +102,208 @@ class __$$TaskResponsibleResponseImplCopyWithImpl<$Res>
     Object? userEmail = null,
     Object? sortOrder = null,
   }) {
-    return _then(_$TaskResponsibleResponseImpl(
+    return _then(TaskResponsibleResponse(
       id: null == id
-          ? _value.id
+          ? _self.id
           : id // ignore: cast_nullable_to_non_nullable
               as int,
       userId: null == userId
-          ? _value.userId
+          ? _self.userId
           : userId // ignore: cast_nullable_to_non_nullable
               as int,
       userName: null == userName
-          ? _value.userName
+          ? _self.userName
           : userName // ignore: cast_nullable_to_non_nullable
               as String,
       userEmail: null == userEmail
-          ? _value.userEmail
+          ? _self.userEmail
           : userEmail // ignore: cast_nullable_to_non_nullable
               as String,
       sortOrder: null == sortOrder
-          ? _value.sortOrder
+          ? _self.sortOrder
           : sortOrder // ignore: cast_nullable_to_non_nullable
               as int,
     ));
   }
 }
 
+/// Adds pattern-matching-related methods to [TaskResponsibleResponse].
+extension TaskResponsibleResponsePatterns on TaskResponsibleResponse {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_TaskResponsibleResponse value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleResponse() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_TaskResponsibleResponse value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleResponse():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_TaskResponsibleResponse value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleResponse() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(int id, int userId, String userName, String userEmail,
+            int sortOrder)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleResponse() when $default != null:
+        return $default(_that.id, _that.userId, _that.userName, _that.userEmail,
+            _that.sortOrder);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(int id, int userId, String userName, String userEmail,
+            int sortOrder)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleResponse():
+        return $default(_that.id, _that.userId, _that.userName, _that.userEmail,
+            _that.sortOrder);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(int id, int userId, String userName, String userEmail,
+            int sortOrder)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleResponse() when $default != null:
+        return $default(_that.id, _that.userId, _that.userName, _that.userEmail,
+            _that.sortOrder);
+      case _:
+        return null;
+    }
+  }
+}
+
 /// @nodoc
 @JsonSerializable()
-class _$TaskResponsibleResponseImpl implements _TaskResponsibleResponse {
-  const _$TaskResponsibleResponseImpl(
+class _TaskResponsibleResponse implements TaskResponsibleResponse {
+  const _TaskResponsibleResponse(
       {required this.id,
       required this.userId,
       required this.userName,
       required this.userEmail,
       required this.sortOrder});
-
-  factory _$TaskResponsibleResponseImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TaskResponsibleResponseImplFromJson(json);
+  factory _TaskResponsibleResponse.fromJson(Map<String, dynamic> json) =>
+      _$TaskResponsibleResponseFromJson(json);
 
   /// TaskResponsible entitetens unikke ID.
   @override
@@ -195,16 +325,27 @@ class _$TaskResponsibleResponseImpl implements _TaskResponsibleResponse {
   @override
   final int sortOrder;
 
+  /// Create a copy of TaskResponsibleResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  String toString() {
-    return 'TaskResponsibleResponse(id: $id, userId: $userId, userName: $userName, userEmail: $userEmail, sortOrder: $sortOrder)';
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @pragma('vm:prefer-inline')
+  _$TaskResponsibleResponseCopyWith<_TaskResponsibleResponse> get copyWith =>
+      __$TaskResponsibleResponseCopyWithImpl<_TaskResponsibleResponse>(
+          this, _$identity);
+
+  @override
+  Map<String, dynamic> toJson() {
+    return _$TaskResponsibleResponseToJson(
+      this,
+    );
   }
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$TaskResponsibleResponseImpl &&
+            other is _TaskResponsibleResponse &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.userId, userId) || other.userId == userId) &&
             (identical(other.userName, userName) ||
@@ -217,169 +358,145 @@ class _$TaskResponsibleResponseImpl implements _TaskResponsibleResponse {
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode =>
-      Object.hash(runtimeType, id, userId, userName, userEmail, sortOrder);
-
-  /// Create a copy of TaskResponsibleResponse
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TaskResponsibleResponseImplCopyWith<_$TaskResponsibleResponseImpl>
-      get copyWith => __$$TaskResponsibleResponseImplCopyWithImpl<
-          _$TaskResponsibleResponseImpl>(this, _$identity);
+  int get hashCode {
+    return Object.hash(runtimeType, id, userId, userName, userEmail, sortOrder);
+  }
 
   @override
-  Map<String, dynamic> toJson() {
-    return _$$TaskResponsibleResponseImplToJson(
-      this,
-    );
+  String toString() {
+    return 'TaskResponsibleResponse(id: $id, userId: $userId, userName: $userName, userEmail: $userEmail, sortOrder: $sortOrder)';
   }
 }
 
-abstract class _TaskResponsibleResponse implements TaskResponsibleResponse {
-  const factory _TaskResponsibleResponse(
-      {required final int id,
-      required final int userId,
-      required final String userName,
-      required final String userEmail,
-      required final int sortOrder}) = _$TaskResponsibleResponseImpl;
-
-  factory _TaskResponsibleResponse.fromJson(Map<String, dynamic> json) =
-      _$TaskResponsibleResponseImpl.fromJson;
-
-  /// TaskResponsible entitetens unikke ID.
+/// @nodoc
+abstract mixin class _$TaskResponsibleResponseCopyWith<$Res>
+    implements $TaskResponsibleResponseCopyWith<$Res> {
+  factory _$TaskResponsibleResponseCopyWith(_TaskResponsibleResponse value,
+          $Res Function(_TaskResponsibleResponse) _then) =
+      __$TaskResponsibleResponseCopyWithImpl;
   @override
-  int get id;
+  @useResult
+  $Res call(
+      {int id, int userId, String userName, String userEmail, int sortOrder});
+}
 
-  /// Brugerens unikke ID.
-  @override
-  int get userId;
+/// @nodoc
+class __$TaskResponsibleResponseCopyWithImpl<$Res>
+    implements _$TaskResponsibleResponseCopyWith<$Res> {
+  __$TaskResponsibleResponseCopyWithImpl(this._self, this._then);
 
-  /// Brugerens visningsnavn.
-  @override
-  String get userName;
-
-  /// Brugerens email-adresse.
-  @override
-  String get userEmail;
-
-  /// Placering i rotationsrækkefølgen (0-baseret).
-  @override
-  int get sortOrder;
+  final _TaskResponsibleResponse _self;
+  final $Res Function(_TaskResponsibleResponse) _then;
 
   /// Create a copy of TaskResponsibleResponse
   /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TaskResponsibleResponseImplCopyWith<_$TaskResponsibleResponseImpl>
-      get copyWith => throw _privateConstructorUsedError;
-}
-
-TaskResponsibleConfigResponse _$TaskResponsibleConfigResponseFromJson(
-    Map<String, dynamic> json) {
-  return _TaskResponsibleConfigResponse.fromJson(json);
+  @pragma('vm:prefer-inline')
+  $Res call({
+    Object? id = null,
+    Object? userId = null,
+    Object? userName = null,
+    Object? userEmail = null,
+    Object? sortOrder = null,
+  }) {
+    return _then(_TaskResponsibleResponse(
+      id: null == id
+          ? _self.id
+          : id // ignore: cast_nullable_to_non_nullable
+              as int,
+      userId: null == userId
+          ? _self.userId
+          : userId // ignore: cast_nullable_to_non_nullable
+              as int,
+      userName: null == userName
+          ? _self.userName
+          : userName // ignore: cast_nullable_to_non_nullable
+              as String,
+      userEmail: null == userEmail
+          ? _self.userEmail
+          : userEmail // ignore: cast_nullable_to_non_nullable
+              as String,
+      sortOrder: null == sortOrder
+          ? _self.sortOrder
+          : sortOrder // ignore: cast_nullable_to_non_nullable
+              as int,
+    ));
+  }
 }
 
 /// @nodoc
 mixin _$TaskResponsibleConfigResponse {
   /// Konfigurationens unikke ID.
-  int get id => throw _privateConstructorUsedError;
+  int get id;
 
   /// ID på den tilknyttede task.
-  int get taskId => throw _privateConstructorUsedError;
+  int get taskId;
 
   /// Strategi for tildeling af ansvarlige.
-  ResponsibleStrategy get strategy => throw _privateConstructorUsedError;
+  ResponsibleStrategy get strategy;
 
   /// Nuværende rotationsindex ved ROUND_ROBIN strategi.
-  int? get currentRotationIndex => throw _privateConstructorUsedError;
+  int? get currentRotationIndex;
 
   /// Liste af ansvarlige brugere i rotationsrækkefølge.
-  List<TaskResponsibleResponse> get responsibles =>
-      throw _privateConstructorUsedError;
-
-  /// Serializes this TaskResponsibleConfigResponse to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  List<TaskResponsibleResponse> get responsibles;
 
   /// Create a copy of TaskResponsibleConfigResponse
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
-  $TaskResponsibleConfigResponseCopyWith<TaskResponsibleConfigResponse>
-      get copyWith => throw _privateConstructorUsedError;
-}
-
-/// @nodoc
-abstract class $TaskResponsibleConfigResponseCopyWith<$Res> {
-  factory $TaskResponsibleConfigResponseCopyWith(
-          TaskResponsibleConfigResponse value,
-          $Res Function(TaskResponsibleConfigResponse) then) =
-      _$TaskResponsibleConfigResponseCopyWithImpl<$Res,
-          TaskResponsibleConfigResponse>;
-  @useResult
-  $Res call(
-      {int id,
-      int taskId,
-      ResponsibleStrategy strategy,
-      int? currentRotationIndex,
-      List<TaskResponsibleResponse> responsibles});
-}
-
-/// @nodoc
-class _$TaskResponsibleConfigResponseCopyWithImpl<$Res,
-        $Val extends TaskResponsibleConfigResponse>
-    implements $TaskResponsibleConfigResponseCopyWith<$Res> {
-  _$TaskResponsibleConfigResponseCopyWithImpl(this._value, this._then);
-
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
-
-  /// Create a copy of TaskResponsibleConfigResponse
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
+  $TaskResponsibleConfigResponseCopyWith<TaskResponsibleConfigResponse>
+      get copyWith => _$TaskResponsibleConfigResponseCopyWithImpl<
+              TaskResponsibleConfigResponse>(
+          this as TaskResponsibleConfigResponse, _$identity);
+
+  /// Serializes this TaskResponsibleConfigResponse to a JSON map.
+  Map<String, dynamic> toJson();
+
   @override
-  $Res call({
-    Object? id = null,
-    Object? taskId = null,
-    Object? strategy = null,
-    Object? currentRotationIndex = freezed,
-    Object? responsibles = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      taskId: null == taskId
-          ? _value.taskId
-          : taskId // ignore: cast_nullable_to_non_nullable
-              as int,
-      strategy: null == strategy
-          ? _value.strategy
-          : strategy // ignore: cast_nullable_to_non_nullable
-              as ResponsibleStrategy,
-      currentRotationIndex: freezed == currentRotationIndex
-          ? _value.currentRotationIndex
-          : currentRotationIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-      responsibles: null == responsibles
-          ? _value.responsibles
-          : responsibles // ignore: cast_nullable_to_non_nullable
-              as List<TaskResponsibleResponse>,
-    ) as $Val);
+  bool operator ==(Object other) {
+    final _this = this as TaskResponsibleConfigResponse;
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is TaskResponsibleConfigResponse &&
+            (identical(other.id, _this.id) || other.id == _this.id) &&
+            (identical(other.taskId, _this.taskId) ||
+                other.taskId == _this.taskId) &&
+            (identical(other.strategy, _this.strategy) ||
+                other.strategy == _this.strategy) &&
+            (identical(
+                    other.currentRotationIndex, _this.currentRotationIndex) ||
+                other.currentRotationIndex == _this.currentRotationIndex) &&
+            const DeepCollectionEquality()
+                .equals(other.responsibles, _this.responsibles));
+  }
+
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  int get hashCode {
+    final _this = this as TaskResponsibleConfigResponse;
+    return Object.hash(
+        runtimeType,
+        _this.id,
+        _this.taskId,
+        _this.strategy,
+        _this.currentRotationIndex,
+        const DeepCollectionEquality().hash(_this.responsibles));
+  }
+
+  @override
+  String toString() {
+    final _this = this as TaskResponsibleConfigResponse;
+    return 'TaskResponsibleConfigResponse(id: ${_this.id}, taskId: ${_this.taskId}, strategy: ${_this.strategy}, currentRotationIndex: ${_this.currentRotationIndex}, responsibles: ${_this.responsibles})';
   }
 }
 
 /// @nodoc
-abstract class _$$TaskResponsibleConfigResponseImplCopyWith<$Res>
-    implements $TaskResponsibleConfigResponseCopyWith<$Res> {
-  factory _$$TaskResponsibleConfigResponseImplCopyWith(
-          _$TaskResponsibleConfigResponseImpl value,
-          $Res Function(_$TaskResponsibleConfigResponseImpl) then) =
-      __$$TaskResponsibleConfigResponseImplCopyWithImpl<$Res>;
-  @override
+abstract mixin class $TaskResponsibleConfigResponseCopyWith<$Res> {
+  factory $TaskResponsibleConfigResponseCopyWith(
+          TaskResponsibleConfigResponse value,
+          $Res Function(TaskResponsibleConfigResponse) _then) =
+      _$TaskResponsibleConfigResponseCopyWithImpl;
   @useResult
   $Res call(
       {int id,
@@ -390,14 +507,12 @@ abstract class _$$TaskResponsibleConfigResponseImplCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$TaskResponsibleConfigResponseImplCopyWithImpl<$Res>
-    extends _$TaskResponsibleConfigResponseCopyWithImpl<$Res,
-        _$TaskResponsibleConfigResponseImpl>
-    implements _$$TaskResponsibleConfigResponseImplCopyWith<$Res> {
-  __$$TaskResponsibleConfigResponseImplCopyWithImpl(
-      _$TaskResponsibleConfigResponseImpl _value,
-      $Res Function(_$TaskResponsibleConfigResponseImpl) _then)
-      : super(_value, _then);
+class _$TaskResponsibleConfigResponseCopyWithImpl<$Res>
+    implements $TaskResponsibleConfigResponseCopyWith<$Res> {
+  _$TaskResponsibleConfigResponseCopyWithImpl(this._self, this._then);
+
+  final TaskResponsibleConfigResponse _self;
+  final $Res Function(TaskResponsibleConfigResponse) _then;
 
   /// Create a copy of TaskResponsibleConfigResponse
   /// with the given fields replaced by the non-null parameter values.
@@ -410,46 +525,222 @@ class __$$TaskResponsibleConfigResponseImplCopyWithImpl<$Res>
     Object? currentRotationIndex = freezed,
     Object? responsibles = null,
   }) {
-    return _then(_$TaskResponsibleConfigResponseImpl(
+    return _then(TaskResponsibleConfigResponse(
       id: null == id
-          ? _value.id
+          ? _self.id
           : id // ignore: cast_nullable_to_non_nullable
               as int,
       taskId: null == taskId
-          ? _value.taskId
+          ? _self.taskId
           : taskId // ignore: cast_nullable_to_non_nullable
               as int,
       strategy: null == strategy
-          ? _value.strategy
+          ? _self.strategy
           : strategy // ignore: cast_nullable_to_non_nullable
               as ResponsibleStrategy,
       currentRotationIndex: freezed == currentRotationIndex
-          ? _value.currentRotationIndex
+          ? _self.currentRotationIndex
           : currentRotationIndex // ignore: cast_nullable_to_non_nullable
               as int?,
       responsibles: null == responsibles
-          ? _value._responsibles
+          ? _self.responsibles
           : responsibles // ignore: cast_nullable_to_non_nullable
               as List<TaskResponsibleResponse>,
     ));
   }
 }
 
+/// Adds pattern-matching-related methods to [TaskResponsibleConfigResponse].
+extension TaskResponsibleConfigResponsePatterns
+    on TaskResponsibleConfigResponse {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_TaskResponsibleConfigResponse value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleConfigResponse() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_TaskResponsibleConfigResponse value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleConfigResponse():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_TaskResponsibleConfigResponse value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleConfigResponse() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            int id,
+            int taskId,
+            ResponsibleStrategy strategy,
+            int? currentRotationIndex,
+            List<TaskResponsibleResponse> responsibles)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleConfigResponse() when $default != null:
+        return $default(_that.id, _that.taskId, _that.strategy,
+            _that.currentRotationIndex, _that.responsibles);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            int id,
+            int taskId,
+            ResponsibleStrategy strategy,
+            int? currentRotationIndex,
+            List<TaskResponsibleResponse> responsibles)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleConfigResponse():
+        return $default(_that.id, _that.taskId, _that.strategy,
+            _that.currentRotationIndex, _that.responsibles);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            int id,
+            int taskId,
+            ResponsibleStrategy strategy,
+            int? currentRotationIndex,
+            List<TaskResponsibleResponse> responsibles)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleConfigResponse() when $default != null:
+        return $default(_that.id, _that.taskId, _that.strategy,
+            _that.currentRotationIndex, _that.responsibles);
+      case _:
+        return null;
+    }
+  }
+}
+
 /// @nodoc
 @JsonSerializable()
-class _$TaskResponsibleConfigResponseImpl
-    implements _TaskResponsibleConfigResponse {
-  const _$TaskResponsibleConfigResponseImpl(
+class _TaskResponsibleConfigResponse implements TaskResponsibleConfigResponse {
+  const _TaskResponsibleConfigResponse(
       {required this.id,
       required this.taskId,
       required this.strategy,
       this.currentRotationIndex,
-      final List<TaskResponsibleResponse> responsibles = const []})
+      List<TaskResponsibleResponse> responsibles = const []})
       : _responsibles = responsibles;
-
-  factory _$TaskResponsibleConfigResponseImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$TaskResponsibleConfigResponseImplFromJson(json);
+  factory _TaskResponsibleConfigResponse.fromJson(Map<String, dynamic> json) =>
+      _$TaskResponsibleConfigResponseFromJson(json);
 
   /// Konfigurationens unikke ID.
   @override
@@ -479,16 +770,27 @@ class _$TaskResponsibleConfigResponseImpl
     return EqualUnmodifiableListView(_responsibles);
   }
 
+  /// Create a copy of TaskResponsibleConfigResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  String toString() {
-    return 'TaskResponsibleConfigResponse(id: $id, taskId: $taskId, strategy: $strategy, currentRotationIndex: $currentRotationIndex, responsibles: $responsibles)';
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @pragma('vm:prefer-inline')
+  _$TaskResponsibleConfigResponseCopyWith<_TaskResponsibleConfigResponse>
+      get copyWith => __$TaskResponsibleConfigResponseCopyWithImpl<
+          _TaskResponsibleConfigResponse>(this, _$identity);
+
+  @override
+  Map<String, dynamic> toJson() {
+    return _$TaskResponsibleConfigResponseToJson(
+      this,
+    );
   }
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$TaskResponsibleConfigResponseImpl &&
+            other is _TaskResponsibleConfigResponse &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.taskId, taskId) || other.taskId == taskId) &&
             (identical(other.strategy, strategy) ||
@@ -496,162 +798,148 @@ class _$TaskResponsibleConfigResponseImpl
             (identical(other.currentRotationIndex, currentRotationIndex) ||
                 other.currentRotationIndex == currentRotationIndex) &&
             const DeepCollectionEquality()
-                .equals(other._responsibles, _responsibles));
+                .equals(other.responsibles, _responsibles));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode => Object.hash(runtimeType, id, taskId, strategy,
-      currentRotationIndex, const DeepCollectionEquality().hash(_responsibles));
+  int get hashCode {
+    return Object.hash(runtimeType, id, taskId, strategy, currentRotationIndex,
+        const DeepCollectionEquality().hash(_responsibles));
+  }
+
+  @override
+  String toString() {
+    return 'TaskResponsibleConfigResponse(id: $id, taskId: $taskId, strategy: $strategy, currentRotationIndex: $currentRotationIndex, responsibles: $responsibles)';
+  }
+}
+
+/// @nodoc
+abstract mixin class _$TaskResponsibleConfigResponseCopyWith<$Res>
+    implements $TaskResponsibleConfigResponseCopyWith<$Res> {
+  factory _$TaskResponsibleConfigResponseCopyWith(
+          _TaskResponsibleConfigResponse value,
+          $Res Function(_TaskResponsibleConfigResponse) _then) =
+      __$TaskResponsibleConfigResponseCopyWithImpl;
+  @override
+  @useResult
+  $Res call(
+      {int id,
+      int taskId,
+      ResponsibleStrategy strategy,
+      int? currentRotationIndex,
+      List<TaskResponsibleResponse> responsibles});
+}
+
+/// @nodoc
+class __$TaskResponsibleConfigResponseCopyWithImpl<$Res>
+    implements _$TaskResponsibleConfigResponseCopyWith<$Res> {
+  __$TaskResponsibleConfigResponseCopyWithImpl(this._self, this._then);
+
+  final _TaskResponsibleConfigResponse _self;
+  final $Res Function(_TaskResponsibleConfigResponse) _then;
 
   /// Create a copy of TaskResponsibleConfigResponse
   /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
-  _$$TaskResponsibleConfigResponseImplCopyWith<
-          _$TaskResponsibleConfigResponseImpl>
-      get copyWith => __$$TaskResponsibleConfigResponseImplCopyWithImpl<
-          _$TaskResponsibleConfigResponseImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TaskResponsibleConfigResponseImplToJson(
-      this,
-    );
+  $Res call({
+    Object? id = null,
+    Object? taskId = null,
+    Object? strategy = null,
+    Object? currentRotationIndex = freezed,
+    Object? responsibles = null,
+  }) {
+    return _then(_TaskResponsibleConfigResponse(
+      id: null == id
+          ? _self.id
+          : id // ignore: cast_nullable_to_non_nullable
+              as int,
+      taskId: null == taskId
+          ? _self.taskId
+          : taskId // ignore: cast_nullable_to_non_nullable
+              as int,
+      strategy: null == strategy
+          ? _self.strategy
+          : strategy // ignore: cast_nullable_to_non_nullable
+              as ResponsibleStrategy,
+      currentRotationIndex: freezed == currentRotationIndex
+          ? _self.currentRotationIndex
+          : currentRotationIndex // ignore: cast_nullable_to_non_nullable
+              as int?,
+      responsibles: null == responsibles
+          ? _self._responsibles
+          : responsibles // ignore: cast_nullable_to_non_nullable
+              as List<TaskResponsibleResponse>,
+    ));
   }
-}
-
-abstract class _TaskResponsibleConfigResponse
-    implements TaskResponsibleConfigResponse {
-  const factory _TaskResponsibleConfigResponse(
-          {required final int id,
-          required final int taskId,
-          required final ResponsibleStrategy strategy,
-          final int? currentRotationIndex,
-          final List<TaskResponsibleResponse> responsibles}) =
-      _$TaskResponsibleConfigResponseImpl;
-
-  factory _TaskResponsibleConfigResponse.fromJson(Map<String, dynamic> json) =
-      _$TaskResponsibleConfigResponseImpl.fromJson;
-
-  /// Konfigurationens unikke ID.
-  @override
-  int get id;
-
-  /// ID på den tilknyttede task.
-  @override
-  int get taskId;
-
-  /// Strategi for tildeling af ansvarlige.
-  @override
-  ResponsibleStrategy get strategy;
-
-  /// Nuværende rotationsindex ved ROUND_ROBIN strategi.
-  @override
-  int? get currentRotationIndex;
-
-  /// Liste af ansvarlige brugere i rotationsrækkefølge.
-  @override
-  List<TaskResponsibleResponse> get responsibles;
-
-  /// Create a copy of TaskResponsibleConfigResponse
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TaskResponsibleConfigResponseImplCopyWith<
-          _$TaskResponsibleConfigResponseImpl>
-      get copyWith => throw _privateConstructorUsedError;
-}
-
-TaskResponsibleConfigRequest _$TaskResponsibleConfigRequestFromJson(
-    Map<String, dynamic> json) {
-  return _TaskResponsibleConfigRequest.fromJson(json);
 }
 
 /// @nodoc
 mixin _$TaskResponsibleConfigRequest {
   /// Strategi for tildeling af ansvarlige.
-  ResponsibleStrategy get strategy => throw _privateConstructorUsedError;
+  ResponsibleStrategy get strategy;
 
   /// Liste af bruger-IDs der er ansvarlige for opgaven.
   /// Rækkefølgen afgør rotationsordenen ved ROUND_ROBIN strategi.
-  List<int> get responsibleUserIds => throw _privateConstructorUsedError;
-
-  /// Serializes this TaskResponsibleConfigRequest to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  List<int> get responsibleUserIds;
 
   /// Create a copy of TaskResponsibleConfigRequest
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
-  $TaskResponsibleConfigRequestCopyWith<TaskResponsibleConfigRequest>
-      get copyWith => throw _privateConstructorUsedError;
-}
-
-/// @nodoc
-abstract class $TaskResponsibleConfigRequestCopyWith<$Res> {
-  factory $TaskResponsibleConfigRequestCopyWith(
-          TaskResponsibleConfigRequest value,
-          $Res Function(TaskResponsibleConfigRequest) then) =
-      _$TaskResponsibleConfigRequestCopyWithImpl<$Res,
-          TaskResponsibleConfigRequest>;
-  @useResult
-  $Res call({ResponsibleStrategy strategy, List<int> responsibleUserIds});
-}
-
-/// @nodoc
-class _$TaskResponsibleConfigRequestCopyWithImpl<$Res,
-        $Val extends TaskResponsibleConfigRequest>
-    implements $TaskResponsibleConfigRequestCopyWith<$Res> {
-  _$TaskResponsibleConfigRequestCopyWithImpl(this._value, this._then);
-
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
-
-  /// Create a copy of TaskResponsibleConfigRequest
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
+  $TaskResponsibleConfigRequestCopyWith<TaskResponsibleConfigRequest>
+      get copyWith => _$TaskResponsibleConfigRequestCopyWithImpl<
+              TaskResponsibleConfigRequest>(
+          this as TaskResponsibleConfigRequest, _$identity);
+
+  /// Serializes this TaskResponsibleConfigRequest to a JSON map.
+  Map<String, dynamic> toJson();
+
   @override
-  $Res call({
-    Object? strategy = null,
-    Object? responsibleUserIds = null,
-  }) {
-    return _then(_value.copyWith(
-      strategy: null == strategy
-          ? _value.strategy
-          : strategy // ignore: cast_nullable_to_non_nullable
-              as ResponsibleStrategy,
-      responsibleUserIds: null == responsibleUserIds
-          ? _value.responsibleUserIds
-          : responsibleUserIds // ignore: cast_nullable_to_non_nullable
-              as List<int>,
-    ) as $Val);
+  bool operator ==(Object other) {
+    final _this = this as TaskResponsibleConfigRequest;
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is TaskResponsibleConfigRequest &&
+            (identical(other.strategy, _this.strategy) ||
+                other.strategy == _this.strategy) &&
+            const DeepCollectionEquality()
+                .equals(other.responsibleUserIds, _this.responsibleUserIds));
+  }
+
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  int get hashCode {
+    final _this = this as TaskResponsibleConfigRequest;
+    return Object.hash(runtimeType, _this.strategy,
+        const DeepCollectionEquality().hash(_this.responsibleUserIds));
+  }
+
+  @override
+  String toString() {
+    final _this = this as TaskResponsibleConfigRequest;
+    return 'TaskResponsibleConfigRequest(strategy: ${_this.strategy}, responsibleUserIds: ${_this.responsibleUserIds})';
   }
 }
 
 /// @nodoc
-abstract class _$$TaskResponsibleConfigRequestImplCopyWith<$Res>
-    implements $TaskResponsibleConfigRequestCopyWith<$Res> {
-  factory _$$TaskResponsibleConfigRequestImplCopyWith(
-          _$TaskResponsibleConfigRequestImpl value,
-          $Res Function(_$TaskResponsibleConfigRequestImpl) then) =
-      __$$TaskResponsibleConfigRequestImplCopyWithImpl<$Res>;
-  @override
+abstract mixin class $TaskResponsibleConfigRequestCopyWith<$Res> {
+  factory $TaskResponsibleConfigRequestCopyWith(
+          TaskResponsibleConfigRequest value,
+          $Res Function(TaskResponsibleConfigRequest) _then) =
+      _$TaskResponsibleConfigRequestCopyWithImpl;
   @useResult
   $Res call({ResponsibleStrategy strategy, List<int> responsibleUserIds});
 }
 
 /// @nodoc
-class __$$TaskResponsibleConfigRequestImplCopyWithImpl<$Res>
-    extends _$TaskResponsibleConfigRequestCopyWithImpl<$Res,
-        _$TaskResponsibleConfigRequestImpl>
-    implements _$$TaskResponsibleConfigRequestImplCopyWith<$Res> {
-  __$$TaskResponsibleConfigRequestImplCopyWithImpl(
-      _$TaskResponsibleConfigRequestImpl _value,
-      $Res Function(_$TaskResponsibleConfigRequestImpl) _then)
-      : super(_value, _then);
+class _$TaskResponsibleConfigRequestCopyWithImpl<$Res>
+    implements $TaskResponsibleConfigRequestCopyWith<$Res> {
+  _$TaskResponsibleConfigRequestCopyWithImpl(this._self, this._then);
+
+  final TaskResponsibleConfigRequest _self;
+  final $Res Function(TaskResponsibleConfigRequest) _then;
 
   /// Create a copy of TaskResponsibleConfigRequest
   /// with the given fields replaced by the non-null parameter values.
@@ -661,30 +949,189 @@ class __$$TaskResponsibleConfigRequestImplCopyWithImpl<$Res>
     Object? strategy = null,
     Object? responsibleUserIds = null,
   }) {
-    return _then(_$TaskResponsibleConfigRequestImpl(
+    return _then(TaskResponsibleConfigRequest(
       strategy: null == strategy
-          ? _value.strategy
+          ? _self.strategy
           : strategy // ignore: cast_nullable_to_non_nullable
               as ResponsibleStrategy,
       responsibleUserIds: null == responsibleUserIds
-          ? _value._responsibleUserIds
+          ? _self.responsibleUserIds
           : responsibleUserIds // ignore: cast_nullable_to_non_nullable
               as List<int>,
     ));
   }
 }
 
+/// Adds pattern-matching-related methods to [TaskResponsibleConfigRequest].
+extension TaskResponsibleConfigRequestPatterns on TaskResponsibleConfigRequest {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_TaskResponsibleConfigRequest value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleConfigRequest() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_TaskResponsibleConfigRequest value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleConfigRequest():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_TaskResponsibleConfigRequest value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleConfigRequest() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            ResponsibleStrategy strategy, List<int> responsibleUserIds)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleConfigRequest() when $default != null:
+        return $default(_that.strategy, _that.responsibleUserIds);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(ResponsibleStrategy strategy, List<int> responsibleUserIds)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleConfigRequest():
+        return $default(_that.strategy, _that.responsibleUserIds);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            ResponsibleStrategy strategy, List<int> responsibleUserIds)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TaskResponsibleConfigRequest() when $default != null:
+        return $default(_that.strategy, _that.responsibleUserIds);
+      case _:
+        return null;
+    }
+  }
+}
+
 /// @nodoc
 @JsonSerializable()
-class _$TaskResponsibleConfigRequestImpl
-    implements _TaskResponsibleConfigRequest {
-  const _$TaskResponsibleConfigRequestImpl(
-      {required this.strategy, final List<int> responsibleUserIds = const []})
+class _TaskResponsibleConfigRequest implements TaskResponsibleConfigRequest {
+  const _TaskResponsibleConfigRequest(
+      {required this.strategy, List<int> responsibleUserIds = const []})
       : _responsibleUserIds = responsibleUserIds;
-
-  factory _$TaskResponsibleConfigRequestImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$TaskResponsibleConfigRequestImplFromJson(json);
+  factory _TaskResponsibleConfigRequest.fromJson(Map<String, dynamic> json) =>
+      _$TaskResponsibleConfigRequestFromJson(json);
 
   /// Strategi for tildeling af ansvarlige.
   @override
@@ -705,68 +1152,85 @@ class _$TaskResponsibleConfigRequestImpl
     return EqualUnmodifiableListView(_responsibleUserIds);
   }
 
+  /// Create a copy of TaskResponsibleConfigRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  String toString() {
-    return 'TaskResponsibleConfigRequest(strategy: $strategy, responsibleUserIds: $responsibleUserIds)';
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @pragma('vm:prefer-inline')
+  _$TaskResponsibleConfigRequestCopyWith<_TaskResponsibleConfigRequest>
+      get copyWith => __$TaskResponsibleConfigRequestCopyWithImpl<
+          _TaskResponsibleConfigRequest>(this, _$identity);
+
+  @override
+  Map<String, dynamic> toJson() {
+    return _$TaskResponsibleConfigRequestToJson(
+      this,
+    );
   }
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$TaskResponsibleConfigRequestImpl &&
+            other is _TaskResponsibleConfigRequest &&
             (identical(other.strategy, strategy) ||
                 other.strategy == strategy) &&
             const DeepCollectionEquality()
-                .equals(other._responsibleUserIds, _responsibleUserIds));
+                .equals(other.responsibleUserIds, _responsibleUserIds));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode => Object.hash(runtimeType, strategy,
-      const DeepCollectionEquality().hash(_responsibleUserIds));
+  int get hashCode {
+    return Object.hash(runtimeType, strategy,
+        const DeepCollectionEquality().hash(_responsibleUserIds));
+  }
+
+  @override
+  String toString() {
+    return 'TaskResponsibleConfigRequest(strategy: $strategy, responsibleUserIds: $responsibleUserIds)';
+  }
+}
+
+/// @nodoc
+abstract mixin class _$TaskResponsibleConfigRequestCopyWith<$Res>
+    implements $TaskResponsibleConfigRequestCopyWith<$Res> {
+  factory _$TaskResponsibleConfigRequestCopyWith(
+          _TaskResponsibleConfigRequest value,
+          $Res Function(_TaskResponsibleConfigRequest) _then) =
+      __$TaskResponsibleConfigRequestCopyWithImpl;
+  @override
+  @useResult
+  $Res call({ResponsibleStrategy strategy, List<int> responsibleUserIds});
+}
+
+/// @nodoc
+class __$TaskResponsibleConfigRequestCopyWithImpl<$Res>
+    implements _$TaskResponsibleConfigRequestCopyWith<$Res> {
+  __$TaskResponsibleConfigRequestCopyWithImpl(this._self, this._then);
+
+  final _TaskResponsibleConfigRequest _self;
+  final $Res Function(_TaskResponsibleConfigRequest) _then;
 
   /// Create a copy of TaskResponsibleConfigRequest
   /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
-  _$$TaskResponsibleConfigRequestImplCopyWith<
-          _$TaskResponsibleConfigRequestImpl>
-      get copyWith => __$$TaskResponsibleConfigRequestImplCopyWithImpl<
-          _$TaskResponsibleConfigRequestImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TaskResponsibleConfigRequestImplToJson(
-      this,
-    );
+  $Res call({
+    Object? strategy = null,
+    Object? responsibleUserIds = null,
+  }) {
+    return _then(_TaskResponsibleConfigRequest(
+      strategy: null == strategy
+          ? _self.strategy
+          : strategy // ignore: cast_nullable_to_non_nullable
+              as ResponsibleStrategy,
+      responsibleUserIds: null == responsibleUserIds
+          ? _self._responsibleUserIds
+          : responsibleUserIds // ignore: cast_nullable_to_non_nullable
+              as List<int>,
+    ));
   }
 }
 
-abstract class _TaskResponsibleConfigRequest
-    implements TaskResponsibleConfigRequest {
-  const factory _TaskResponsibleConfigRequest(
-      {required final ResponsibleStrategy strategy,
-      final List<int> responsibleUserIds}) = _$TaskResponsibleConfigRequestImpl;
-
-  factory _TaskResponsibleConfigRequest.fromJson(Map<String, dynamic> json) =
-      _$TaskResponsibleConfigRequestImpl.fromJson;
-
-  /// Strategi for tildeling af ansvarlige.
-  @override
-  ResponsibleStrategy get strategy;
-
-  /// Liste af bruger-IDs der er ansvarlige for opgaven.
-  /// Rækkefølgen afgør rotationsordenen ved ROUND_ROBIN strategi.
-  @override
-  List<int> get responsibleUserIds;
-
-  /// Create a copy of TaskResponsibleConfigRequest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TaskResponsibleConfigRequestImplCopyWith<
-          _$TaskResponsibleConfigRequestImpl>
-      get copyWith => throw _privateConstructorUsedError;
-}
+// dart format on

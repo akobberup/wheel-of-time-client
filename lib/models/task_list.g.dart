@@ -6,9 +6,8 @@ part of 'task_list.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$TaskListResponseImpl _$$TaskListResponseImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TaskListResponseImpl(
+_TaskListResponse _$TaskListResponseFromJson(Map<String, dynamic> json) =>
+    _TaskListResponse(
       id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       description: json['description'] as String?,
@@ -22,8 +21,7 @@ _$TaskListResponseImpl _$$TaskListResponseImplFromJson(
       memberCount: (json['memberCount'] as num?)?.toInt() ?? 0,
     );
 
-Map<String, dynamic> _$$TaskListResponseImplToJson(
-        _$TaskListResponseImpl instance) =>
+Map<String, dynamic> _$TaskListResponseToJson(_TaskListResponse instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,
@@ -37,32 +35,32 @@ Map<String, dynamic> _$$TaskListResponseImplToJson(
       'memberCount': instance.memberCount,
     };
 
-_$CreateTaskListRequestImpl _$$CreateTaskListRequestImplFromJson(
+_CreateTaskListRequest _$CreateTaskListRequestFromJson(
         Map<String, dynamic> json) =>
-    _$CreateTaskListRequestImpl(
+    _CreateTaskListRequest(
       name: json['name'] as String,
       description: json['description'] as String?,
       visualThemeId: (json['visualThemeId'] as num?)?.toInt(),
     );
 
-Map<String, dynamic> _$$CreateTaskListRequestImplToJson(
-        _$CreateTaskListRequestImpl instance) =>
+Map<String, dynamic> _$CreateTaskListRequestToJson(
+        _CreateTaskListRequest instance) =>
     <String, dynamic>{
       'name': instance.name,
       'description': instance.description,
       'visualThemeId': instance.visualThemeId,
     };
 
-_$UpdateTaskListRequestImpl _$$UpdateTaskListRequestImplFromJson(
+_UpdateTaskListRequest _$UpdateTaskListRequestFromJson(
         Map<String, dynamic> json) =>
-    _$UpdateTaskListRequestImpl(
+    _UpdateTaskListRequest(
       name: json['name'] as String?,
       description: json['description'] as String?,
       visualThemeId: (json['visualThemeId'] as num?)?.toInt(),
     );
 
-Map<String, dynamic> _$$UpdateTaskListRequestImplToJson(
-        _$UpdateTaskListRequestImpl instance) =>
+Map<String, dynamic> _$UpdateTaskListRequestToJson(
+        _UpdateTaskListRequest instance) =>
     <String, dynamic>{
       'name': instance.name,
       'description': instance.description,

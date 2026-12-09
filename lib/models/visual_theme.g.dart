@@ -6,9 +6,8 @@ part of 'visual_theme.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$VisualThemeResponseImpl _$$VisualThemeResponseImplFromJson(
-        Map<String, dynamic> json) =>
-    _$VisualThemeResponseImpl(
+_VisualThemeResponse _$VisualThemeResponseFromJson(Map<String, dynamic> json) =>
+    _VisualThemeResponse(
       id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       displayName: json['displayName'] as String,
@@ -16,8 +15,8 @@ _$VisualThemeResponseImpl _$$VisualThemeResponseImplFromJson(
       secondaryColor: json['secondaryColor'] as String,
     );
 
-Map<String, dynamic> _$$VisualThemeResponseImplToJson(
-        _$VisualThemeResponseImpl instance) =>
+Map<String, dynamic> _$VisualThemeResponseToJson(
+        _VisualThemeResponse instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,

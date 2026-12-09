@@ -17,7 +17,7 @@ enum LogLevel {
 
 /// Remote log entry der sendes til backend
 @freezed
-class LogEntry with _$LogEntry {
+abstract class LogEntry with _$LogEntry {
   const factory LogEntry({
     required LogLevel level,
     required String message,

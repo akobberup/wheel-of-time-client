@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'log_entry.dart';
@@ -9,127 +9,86 @@ part of 'log_entry.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-LogEntry _$LogEntryFromJson(Map<String, dynamic> json) {
-  return _LogEntry.fromJson(json);
-}
 
 /// @nodoc
 mixin _$LogEntry {
-  LogLevel get level => throw _privateConstructorUsedError;
-  String get message => throw _privateConstructorUsedError;
-  String get timestamp => throw _privateConstructorUsedError;
-  String get clientVersion => throw _privateConstructorUsedError;
-  String? get userId => throw _privateConstructorUsedError;
-  String? get category => throw _privateConstructorUsedError;
-  Map<String, dynamic>? get metadata => throw _privateConstructorUsedError;
-  String? get stackTrace => throw _privateConstructorUsedError;
-  String? get errorType => throw _privateConstructorUsedError;
-
-  /// Serializes this LogEntry to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  LogLevel get level;
+  String get message;
+  String get timestamp;
+  String get clientVersion;
+  String? get userId;
+  String? get category;
+  Map<String, dynamic>? get metadata;
+  String? get stackTrace;
+  String? get errorType;
 
   /// Create a copy of LogEntry
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
-  $LogEntryCopyWith<LogEntry> get copyWith =>
-      throw _privateConstructorUsedError;
-}
-
-/// @nodoc
-abstract class $LogEntryCopyWith<$Res> {
-  factory $LogEntryCopyWith(LogEntry value, $Res Function(LogEntry) then) =
-      _$LogEntryCopyWithImpl<$Res, LogEntry>;
-  @useResult
-  $Res call(
-      {LogLevel level,
-      String message,
-      String timestamp,
-      String clientVersion,
-      String? userId,
-      String? category,
-      Map<String, dynamic>? metadata,
-      String? stackTrace,
-      String? errorType});
-}
-
-/// @nodoc
-class _$LogEntryCopyWithImpl<$Res, $Val extends LogEntry>
-    implements $LogEntryCopyWith<$Res> {
-  _$LogEntryCopyWithImpl(this._value, this._then);
-
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
-
-  /// Create a copy of LogEntry
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
+  $LogEntryCopyWith<LogEntry> get copyWith =>
+      _$LogEntryCopyWithImpl<LogEntry>(this as LogEntry, _$identity);
+
+  /// Serializes this LogEntry to a JSON map.
+  Map<String, dynamic> toJson();
+
   @override
-  $Res call({
-    Object? level = null,
-    Object? message = null,
-    Object? timestamp = null,
-    Object? clientVersion = null,
-    Object? userId = freezed,
-    Object? category = freezed,
-    Object? metadata = freezed,
-    Object? stackTrace = freezed,
-    Object? errorType = freezed,
-  }) {
-    return _then(_value.copyWith(
-      level: null == level
-          ? _value.level
-          : level // ignore: cast_nullable_to_non_nullable
-              as LogLevel,
-      message: null == message
-          ? _value.message
-          : message // ignore: cast_nullable_to_non_nullable
-              as String,
-      timestamp: null == timestamp
-          ? _value.timestamp
-          : timestamp // ignore: cast_nullable_to_non_nullable
-              as String,
-      clientVersion: null == clientVersion
-          ? _value.clientVersion
-          : clientVersion // ignore: cast_nullable_to_non_nullable
-              as String,
-      userId: freezed == userId
-          ? _value.userId
-          : userId // ignore: cast_nullable_to_non_nullable
-              as String?,
-      category: freezed == category
-          ? _value.category
-          : category // ignore: cast_nullable_to_non_nullable
-              as String?,
-      metadata: freezed == metadata
-          ? _value.metadata
-          : metadata // ignore: cast_nullable_to_non_nullable
-              as Map<String, dynamic>?,
-      stackTrace: freezed == stackTrace
-          ? _value.stackTrace
-          : stackTrace // ignore: cast_nullable_to_non_nullable
-              as String?,
-      errorType: freezed == errorType
-          ? _value.errorType
-          : errorType // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+  bool operator ==(Object other) {
+    final _this = this as LogEntry;
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is LogEntry &&
+            (identical(other.level, _this.level) ||
+                other.level == _this.level) &&
+            (identical(other.message, _this.message) ||
+                other.message == _this.message) &&
+            (identical(other.timestamp, _this.timestamp) ||
+                other.timestamp == _this.timestamp) &&
+            (identical(other.clientVersion, _this.clientVersion) ||
+                other.clientVersion == _this.clientVersion) &&
+            (identical(other.userId, _this.userId) ||
+                other.userId == _this.userId) &&
+            (identical(other.category, _this.category) ||
+                other.category == _this.category) &&
+            const DeepCollectionEquality()
+                .equals(other.metadata, _this.metadata) &&
+            (identical(other.stackTrace, _this.stackTrace) ||
+                other.stackTrace == _this.stackTrace) &&
+            (identical(other.errorType, _this.errorType) ||
+                other.errorType == _this.errorType));
+  }
+
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  int get hashCode {
+    final _this = this as LogEntry;
+    return Object.hash(
+        runtimeType,
+        _this.level,
+        _this.message,
+        _this.timestamp,
+        _this.clientVersion,
+        _this.userId,
+        _this.category,
+        const DeepCollectionEquality().hash(_this.metadata),
+        _this.stackTrace,
+        _this.errorType);
+  }
+
+  @override
+  String toString() {
+    final _this = this as LogEntry;
+    return 'LogEntry(level: ${_this.level}, message: ${_this.message}, timestamp: ${_this.timestamp}, clientVersion: ${_this.clientVersion}, userId: ${_this.userId}, category: ${_this.category}, metadata: ${_this.metadata}, stackTrace: ${_this.stackTrace}, errorType: ${_this.errorType})';
   }
 }
 
 /// @nodoc
-abstract class _$$LogEntryImplCopyWith<$Res>
-    implements $LogEntryCopyWith<$Res> {
-  factory _$$LogEntryImplCopyWith(
-          _$LogEntryImpl value, $Res Function(_$LogEntryImpl) then) =
-      __$$LogEntryImplCopyWithImpl<$Res>;
-  @override
+abstract mixin class $LogEntryCopyWith<$Res> {
+  factory $LogEntryCopyWith(LogEntry value, $Res Function(LogEntry) _then) =
+      _$LogEntryCopyWithImpl;
   @useResult
   $Res call(
       {LogLevel level,
@@ -144,12 +103,11 @@ abstract class _$$LogEntryImplCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$LogEntryImplCopyWithImpl<$Res>
-    extends _$LogEntryCopyWithImpl<$Res, _$LogEntryImpl>
-    implements _$$LogEntryImplCopyWith<$Res> {
-  __$$LogEntryImplCopyWithImpl(
-      _$LogEntryImpl _value, $Res Function(_$LogEntryImpl) _then)
-      : super(_value, _then);
+class _$LogEntryCopyWithImpl<$Res> implements $LogEntryCopyWith<$Res> {
+  _$LogEntryCopyWithImpl(this._self, this._then);
+
+  final LogEntry _self;
+  final $Res Function(LogEntry) _then;
 
   /// Create a copy of LogEntry
   /// with the given fields replaced by the non-null parameter values.
@@ -166,64 +124,277 @@ class __$$LogEntryImplCopyWithImpl<$Res>
     Object? stackTrace = freezed,
     Object? errorType = freezed,
   }) {
-    return _then(_$LogEntryImpl(
+    return _then(LogEntry(
       level: null == level
-          ? _value.level
+          ? _self.level
           : level // ignore: cast_nullable_to_non_nullable
               as LogLevel,
       message: null == message
-          ? _value.message
+          ? _self.message
           : message // ignore: cast_nullable_to_non_nullable
               as String,
       timestamp: null == timestamp
-          ? _value.timestamp
+          ? _self.timestamp
           : timestamp // ignore: cast_nullable_to_non_nullable
               as String,
       clientVersion: null == clientVersion
-          ? _value.clientVersion
+          ? _self.clientVersion
           : clientVersion // ignore: cast_nullable_to_non_nullable
               as String,
       userId: freezed == userId
-          ? _value.userId
+          ? _self.userId
           : userId // ignore: cast_nullable_to_non_nullable
               as String?,
       category: freezed == category
-          ? _value.category
+          ? _self.category
           : category // ignore: cast_nullable_to_non_nullable
               as String?,
       metadata: freezed == metadata
-          ? _value._metadata
+          ? _self.metadata
           : metadata // ignore: cast_nullable_to_non_nullable
               as Map<String, dynamic>?,
       stackTrace: freezed == stackTrace
-          ? _value.stackTrace
+          ? _self.stackTrace
           : stackTrace // ignore: cast_nullable_to_non_nullable
               as String?,
       errorType: freezed == errorType
-          ? _value.errorType
+          ? _self.errorType
           : errorType // ignore: cast_nullable_to_non_nullable
               as String?,
     ));
   }
 }
 
+/// Adds pattern-matching-related methods to [LogEntry].
+extension LogEntryPatterns on LogEntry {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_LogEntry value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _LogEntry() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_LogEntry value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _LogEntry():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_LogEntry value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _LogEntry() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            LogLevel level,
+            String message,
+            String timestamp,
+            String clientVersion,
+            String? userId,
+            String? category,
+            Map<String, dynamic>? metadata,
+            String? stackTrace,
+            String? errorType)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _LogEntry() when $default != null:
+        return $default(
+            _that.level,
+            _that.message,
+            _that.timestamp,
+            _that.clientVersion,
+            _that.userId,
+            _that.category,
+            _that.metadata,
+            _that.stackTrace,
+            _that.errorType);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            LogLevel level,
+            String message,
+            String timestamp,
+            String clientVersion,
+            String? userId,
+            String? category,
+            Map<String, dynamic>? metadata,
+            String? stackTrace,
+            String? errorType)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _LogEntry():
+        return $default(
+            _that.level,
+            _that.message,
+            _that.timestamp,
+            _that.clientVersion,
+            _that.userId,
+            _that.category,
+            _that.metadata,
+            _that.stackTrace,
+            _that.errorType);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            LogLevel level,
+            String message,
+            String timestamp,
+            String clientVersion,
+            String? userId,
+            String? category,
+            Map<String, dynamic>? metadata,
+            String? stackTrace,
+            String? errorType)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _LogEntry() when $default != null:
+        return $default(
+            _that.level,
+            _that.message,
+            _that.timestamp,
+            _that.clientVersion,
+            _that.userId,
+            _that.category,
+            _that.metadata,
+            _that.stackTrace,
+            _that.errorType);
+      case _:
+        return null;
+    }
+  }
+}
+
 /// @nodoc
 @JsonSerializable()
-class _$LogEntryImpl implements _LogEntry {
-  const _$LogEntryImpl(
+class _LogEntry implements LogEntry {
+  const _LogEntry(
       {required this.level,
       required this.message,
       required this.timestamp,
       required this.clientVersion,
       this.userId,
       this.category,
-      final Map<String, dynamic>? metadata,
+      Map<String, dynamic>? metadata,
       this.stackTrace,
       this.errorType})
       : _metadata = metadata;
-
-  factory _$LogEntryImpl.fromJson(Map<String, dynamic> json) =>
-      _$$LogEntryImplFromJson(json);
+  factory _LogEntry.fromJson(Map<String, dynamic> json) =>
+      _$LogEntryFromJson(json);
 
   @override
   final LogLevel level;
@@ -252,16 +423,26 @@ class _$LogEntryImpl implements _LogEntry {
   @override
   final String? errorType;
 
+  /// Create a copy of LogEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  String toString() {
-    return 'LogEntry(level: $level, message: $message, timestamp: $timestamp, clientVersion: $clientVersion, userId: $userId, category: $category, metadata: $metadata, stackTrace: $stackTrace, errorType: $errorType)';
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @pragma('vm:prefer-inline')
+  _$LogEntryCopyWith<_LogEntry> get copyWith =>
+      __$LogEntryCopyWithImpl<_LogEntry>(this, _$identity);
+
+  @override
+  Map<String, dynamic> toJson() {
+    return _$LogEntryToJson(
+      this,
+    );
   }
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$LogEntryImpl &&
+            other is _LogEntry &&
             (identical(other.level, level) || other.level == level) &&
             (identical(other.message, message) || other.message == message) &&
             (identical(other.timestamp, timestamp) ||
@@ -271,7 +452,7 @@ class _$LogEntryImpl implements _LogEntry {
             (identical(other.userId, userId) || other.userId == userId) &&
             (identical(other.category, category) ||
                 other.category == category) &&
-            const DeepCollectionEquality().equals(other._metadata, _metadata) &&
+            const DeepCollectionEquality().equals(other.metadata, _metadata) &&
             (identical(other.stackTrace, stackTrace) ||
                 other.stackTrace == stackTrace) &&
             (identical(other.errorType, errorType) ||
@@ -280,72 +461,106 @@ class _$LogEntryImpl implements _LogEntry {
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      level,
-      message,
-      timestamp,
-      clientVersion,
-      userId,
-      category,
-      const DeepCollectionEquality().hash(_metadata),
-      stackTrace,
-      errorType);
-
-  /// Create a copy of LogEntry
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$LogEntryImplCopyWith<_$LogEntryImpl> get copyWith =>
-      __$$LogEntryImplCopyWithImpl<_$LogEntryImpl>(this, _$identity);
+  int get hashCode {
+    return Object.hash(
+        runtimeType,
+        level,
+        message,
+        timestamp,
+        clientVersion,
+        userId,
+        category,
+        const DeepCollectionEquality().hash(_metadata),
+        stackTrace,
+        errorType);
+  }
 
   @override
-  Map<String, dynamic> toJson() {
-    return _$$LogEntryImplToJson(
-      this,
-    );
+  String toString() {
+    return 'LogEntry(level: $level, message: $message, timestamp: $timestamp, clientVersion: $clientVersion, userId: $userId, category: $category, metadata: $metadata, stackTrace: $stackTrace, errorType: $errorType)';
   }
 }
 
-abstract class _LogEntry implements LogEntry {
-  const factory _LogEntry(
-      {required final LogLevel level,
-      required final String message,
-      required final String timestamp,
-      required final String clientVersion,
-      final String? userId,
-      final String? category,
-      final Map<String, dynamic>? metadata,
-      final String? stackTrace,
-      final String? errorType}) = _$LogEntryImpl;
+/// @nodoc
+abstract mixin class _$LogEntryCopyWith<$Res>
+    implements $LogEntryCopyWith<$Res> {
+  factory _$LogEntryCopyWith(_LogEntry value, $Res Function(_LogEntry) _then) =
+      __$LogEntryCopyWithImpl;
+  @override
+  @useResult
+  $Res call(
+      {LogLevel level,
+      String message,
+      String timestamp,
+      String clientVersion,
+      String? userId,
+      String? category,
+      Map<String, dynamic>? metadata,
+      String? stackTrace,
+      String? errorType});
+}
 
-  factory _LogEntry.fromJson(Map<String, dynamic> json) =
-      _$LogEntryImpl.fromJson;
+/// @nodoc
+class __$LogEntryCopyWithImpl<$Res> implements _$LogEntryCopyWith<$Res> {
+  __$LogEntryCopyWithImpl(this._self, this._then);
 
-  @override
-  LogLevel get level;
-  @override
-  String get message;
-  @override
-  String get timestamp;
-  @override
-  String get clientVersion;
-  @override
-  String? get userId;
-  @override
-  String? get category;
-  @override
-  Map<String, dynamic>? get metadata;
-  @override
-  String? get stackTrace;
-  @override
-  String? get errorType;
+  final _LogEntry _self;
+  final $Res Function(_LogEntry) _then;
 
   /// Create a copy of LogEntry
   /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$LogEntryImplCopyWith<_$LogEntryImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+  @pragma('vm:prefer-inline')
+  $Res call({
+    Object? level = null,
+    Object? message = null,
+    Object? timestamp = null,
+    Object? clientVersion = null,
+    Object? userId = freezed,
+    Object? category = freezed,
+    Object? metadata = freezed,
+    Object? stackTrace = freezed,
+    Object? errorType = freezed,
+  }) {
+    return _then(_LogEntry(
+      level: null == level
+          ? _self.level
+          : level // ignore: cast_nullable_to_non_nullable
+              as LogLevel,
+      message: null == message
+          ? _self.message
+          : message // ignore: cast_nullable_to_non_nullable
+              as String,
+      timestamp: null == timestamp
+          ? _self.timestamp
+          : timestamp // ignore: cast_nullable_to_non_nullable
+              as String,
+      clientVersion: null == clientVersion
+          ? _self.clientVersion
+          : clientVersion // ignore: cast_nullable_to_non_nullable
+              as String,
+      userId: freezed == userId
+          ? _self.userId
+          : userId // ignore: cast_nullable_to_non_nullable
+              as String?,
+      category: freezed == category
+          ? _self.category
+          : category // ignore: cast_nullable_to_non_nullable
+              as String?,
+      metadata: freezed == metadata
+          ? _self._metadata
+          : metadata // ignore: cast_nullable_to_non_nullable
+              as Map<String, dynamic>?,
+      stackTrace: freezed == stackTrace
+          ? _self.stackTrace
+          : stackTrace // ignore: cast_nullable_to_non_nullable
+              as String?,
+      errorType: freezed == errorType
+          ? _self.errorType
+          : errorType // ignore: cast_nullable_to_non_nullable
+              as String?,
+    ));
+  }
 }
+
+// dart format on

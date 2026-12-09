@@ -6,8 +6,8 @@ part of 'cheer.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$CheerResponseImpl _$$CheerResponseImplFromJson(Map<String, dynamic> json) =>
-    _$CheerResponseImpl(
+_CheerResponse _$CheerResponseFromJson(Map<String, dynamic> json) =>
+    _CheerResponse(
       id: (json['id'] as num).toInt(),
       taskInstanceId: (json['taskInstanceId'] as num).toInt(),
       userId: (json['userId'] as num).toInt(),
@@ -17,7 +17,7 @@ _$CheerResponseImpl _$$CheerResponseImplFromJson(Map<String, dynamic> json) =>
       createdAt: DateTime.parse(json['createdAt'] as String),
     );
 
-Map<String, dynamic> _$$CheerResponseImplToJson(_$CheerResponseImpl instance) =>
+Map<String, dynamic> _$CheerResponseToJson(_CheerResponse instance) =>
     <String, dynamic>{
       'id': instance.id,
       'taskInstanceId': instance.taskInstanceId,

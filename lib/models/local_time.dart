@@ -3,7 +3,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'local_time.freezed.dart';
 
 @freezed
-class LocalTime with _$LocalTime {
+abstract class LocalTime with _$LocalTime {
   const LocalTime._();
 
   const factory LocalTime({

@@ -6,8 +6,8 @@ part of 'task.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$TaskResponseImpl _$$TaskResponseImplFromJson(Map<String, dynamic> json) =>
-    _$TaskResponseImpl(
+_TaskResponse _$TaskResponseFromJson(Map<String, dynamic> json) =>
+    _TaskResponse(
       id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       description: json['description'] as String?,
@@ -36,7 +36,7 @@ _$TaskResponseImpl _$$TaskResponseImplFromJson(Map<String, dynamic> json) =>
               VacationMode.NO_CHANGE,
     );
 
-Map<String, dynamic> _$$TaskResponseImplToJson(_$TaskResponseImpl instance) =>
+Map<String, dynamic> _$TaskResponseToJson(_TaskResponse instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,
@@ -64,9 +64,8 @@ const _$VacationModeEnumMap = {
   VacationMode.NOT_IN_VACATION: 'NOT_IN_VACATION',
 };
 
-_$CreateTaskRequestImpl _$$CreateTaskRequestImplFromJson(
-        Map<String, dynamic> json) =>
-    _$CreateTaskRequestImpl(
+_CreateTaskRequest _$CreateTaskRequestFromJson(Map<String, dynamic> json) =>
+    _CreateTaskRequest(
       name: json['name'] as String,
       description: json['description'] as String?,
       taskListId: (json['taskListId'] as num).toInt(),
@@ -83,8 +82,7 @@ _$CreateTaskRequestImpl _$$CreateTaskRequestImplFromJson(
           $enumDecodeNullable(_$VacationModeEnumMap, json['vacationMode']),
     );
 
-Map<String, dynamic> _$$CreateTaskRequestImplToJson(
-        _$CreateTaskRequestImpl instance) =>
+Map<String, dynamic> _$CreateTaskRequestToJson(_CreateTaskRequest instance) =>
     <String, dynamic>{
       'name': instance.name,
       'description': instance.description,
@@ -100,9 +98,8 @@ Map<String, dynamic> _$$CreateTaskRequestImplToJson(
       'vacationMode': instance.vacationMode,
     };
 
-_$UpdateTaskRequestImpl _$$UpdateTaskRequestImplFromJson(
-        Map<String, dynamic> json) =>
-    _$UpdateTaskRequestImpl(
+_UpdateTaskRequest _$UpdateTaskRequestFromJson(Map<String, dynamic> json) =>
+    _UpdateTaskRequest(
       name: json['name'] as String?,
       description: json['description'] as String?,
       schedule: _$JsonConverterFromJson<Map<String, dynamic>, TaskSchedule>(
@@ -118,8 +115,7 @@ _$UpdateTaskRequestImpl _$$UpdateTaskRequestImplFromJson(
           $enumDecodeNullable(_$VacationModeEnumMap, json['vacationMode']),
     );
 
-Map<String, dynamic> _$$UpdateTaskRequestImplToJson(
-        _$UpdateTaskRequestImpl instance) =>
+Map<String, dynamic> _$UpdateTaskRequestToJson(_UpdateTaskRequest instance) =>
     <String, dynamic>{
       'name': instance.name,
       'description': instance.description,

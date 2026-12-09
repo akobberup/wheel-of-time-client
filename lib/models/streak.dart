@@ -4,7 +4,7 @@ part 'streak.freezed.dart';
 part 'streak.g.dart';
 
 @freezed
-class StreakResponse with _$StreakResponse {
+abstract class StreakResponse with _$StreakResponse {
   const factory StreakResponse({
     required int id,
     required int taskId,
