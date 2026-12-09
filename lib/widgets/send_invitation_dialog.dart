@@ -87,7 +87,8 @@ class _SendInvitationDialogState extends ConsumerState<SendInvitationDialog>
 
     try {
       // Tjek og anmod om permission
-      final hasPermission = await FlutterContacts.requestPermission();
+      final status = await FlutterContacts.permissions.request(PermissionType.read);
+      final hasPermission = status == PermissionStatus.granted || status == PermissionStatus.limited;
 
       if (!hasPermission) {
         if (mounted) {
@@ -98,9 +99,10 @@ class _SendInvitationDialogState extends ConsumerState<SendInvitationDialog>
       }
 
       // Åbn native kontakt-picker
-      final contact = await FlutterContacts.openExternalPick();
+      final contact = await FlutterContacts.native.showPicker();
+      final contactId = contact?.id;
 
-      if (contact == null) {
+      if (contactId == null) {
         if (mounted) {
           setState(() => _isLoadingContacts = false);
         }
@@ -108,9 +110,9 @@ class _SendInvitationDialogState extends ConsumerState<SendInvitationDialog>
       }
 
       // Hent fuld kontakt med email-adresser
-      final fullContact = await FlutterContacts.getContact(
-        contact.id,
-        withProperties: true,
+      final fullContact = await FlutterContacts.get(
+        contactId,
+        properties: {ContactProperty.name, ContactProperty.email},
       );
 
       if (!mounted) return;
@@ -224,8 +226,8 @@ class _SendInvitationDialogState extends ConsumerState<SendInvitationDialog>
                 color: primaryColor,
               ),
               title: Text(email.address),
-              subtitle: email.label.name.isNotEmpty
-                  ? Text(email.label.name)
+              subtitle: _emailLabelText(email).isNotEmpty
+                  ? Text(_emailLabelText(email))
                   : null,
               onTap: () {
                 Navigator.of(context).pop();
@@ -237,6 +239,12 @@ class _SendInvitationDialogState extends ConsumerState<SendInvitationDialog>
         ),
       ),
     );
+  }
+
+  /// Etiketten på en email-adresse: den brugerdefinerede tekst, ellers typen (fx home, work).
+  String _emailLabelText(Email email) {
+    final customLabel = email.label.customLabel;
+    return customLabel != null && customLabel.isNotEmpty ? customLabel : email.label.label.name;
   }
 
   /// Vælger en kontakt med den angivne email.
@@ -460,9 +468,8 @@ class _SendInvitationDialogState extends ConsumerState<SendInvitationDialog>
   /// Bygger kontakt-kort der vises over email-feltet når en kontakt er valgt.
   Widget _buildSelectedContactCard(Color primaryColor, ColorScheme colorScheme) {
     final contact = _selectedContact!;
-    final displayName = contact.displayName.isNotEmpty
-        ? contact.displayName
-        : _emailController.text;
+    final contactName = contact.displayName ?? '';
+    final displayName = contactName.isNotEmpty ? contactName : _emailController.text;
 
     return AnimatedContainer(
       duration: const Duration(milliseconds: 200),
