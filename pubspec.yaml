@@ -34,7 +34,7 @@ dependencies:
   image_picker: ^1.0.7
 
   # Cached Network Images
-  cached_network_image: ^3.3.1
+  cached_network_image: ^4.1.1
 
   # Local Notifications
   flutter_local_notifications: ^23.0.4
@@ -43,7 +43,7 @@ dependencies:
   intl: ^0.20.2
 
   # Shimmer Loading Effect
-  shimmer: ^3.0.0
+  shimmer: ^4.0.0
 
   # Lottie Animations
   lottie: ^3.1.3
