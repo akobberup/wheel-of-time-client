@@ -1,7 +1,7 @@
 name: aarshjulet
 description: Årshjulet - Hold styr på tilbagevendende opgaver
 publish_to: 'none'
-version: 1.19.0+36
+version: 1.20.0+37
 
 environment:
   sdk: ^3.12.0
