@@ -21,7 +21,7 @@ dependencies:
   http: ^1.2.2
 
   # Secure Storage (mobile)
-  flutter_secure_storage: ^9.2.2
+  flutter_secure_storage: ^10.3.1
 
   # Storage (web)
   shared_preferences: ^2.3.4
@@ -61,7 +61,7 @@ dependencies:
   url_launcher: ^6.2.5
 
   # Læs app-version ved runtime
-  package_info_plus: ^8.1.1
+  package_info_plus: ^10.2.2
 
   # Kontakt-adgang (til invitationer)
   flutter_contacts: ^1.1.7+1
