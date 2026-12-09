@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/legacy.dart';
 import '../models/task_instance.dart';
 import '../services/api_service.dart';
 import 'auth_provider.dart';

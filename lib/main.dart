@@ -32,7 +32,9 @@ void main() async {
     await FcmService().initialize();
   }
 
-  final container = ProviderContainer();
+  // Riverpod 3 prøver fejlede providers igen automatisk. Det er slået fra,
+  // så API-fejl (fx 401) vises med det samme og ikke giver gentagne kald.
+  final container = ProviderContainer(retry: (retryCount, error) => null);
   final logger = container.read(remoteLoggerProvider);
 
   // Tøm eventuelle logs der blev gemt i en tidligere session (fx fordi

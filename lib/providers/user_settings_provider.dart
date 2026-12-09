@@ -18,7 +18,7 @@ class UserSettingsNotifier extends AsyncNotifier<UserSettingsResponse> {
     final apiService = ref.read(apiServiceProvider);
 
     // Optimistic update - opdater state med det samme
-    final currentState = state.valueOrNull;
+    final currentState = state.value;
     if (currentState != null) {
       state = AsyncValue.data(
         UserSettingsResponse(

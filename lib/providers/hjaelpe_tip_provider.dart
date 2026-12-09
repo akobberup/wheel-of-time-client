@@ -26,12 +26,12 @@ class HjaelpeTipNotifier extends AsyncNotifier<Set<String>> {
   }
 
   Future<bool> erSet(String tipId) async {
-    final sete = state.valueOrNull ?? {};
+    final sete = state.value ?? {};
     return sete.contains(tipId);
   }
 
   Future<void> markerSomSet(String tipId) async {
-    final sete = Set<String>.from(state.valueOrNull ?? {});
+    final sete = Set<String>.from(state.value ?? {});
     sete.add(tipId);
     state = AsyncValue.data(sete);
 

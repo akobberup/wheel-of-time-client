@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/legacy.dart';
 import '../models/notification.dart';
 import '../models/enums.dart';
 import '../services/api_service.dart';

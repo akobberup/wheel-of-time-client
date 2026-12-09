@@ -63,7 +63,7 @@ class _TaskListsScreenState extends ConsumerState<TaskListsScreen> {
   ) {
     // Onboarding: Åbn create-dialog automatisk hvis ingen lister findes
     // Spring over hvis brugeren har ventende invitationer - de skal håndtere dem først
-    final hasPendingInvitations = ref.watch(invitationProvider).valueOrNull?.isNotEmpty ?? false;
+    final hasPendingInvitations = ref.watch(invitationProvider).value?.isNotEmpty ?? false;
     if (taskLists.isEmpty && !_hasShownCreateDialog && !hasPendingInvitations) {
       _hasShownCreateDialog = true;
       WidgetsBinding.instance.addPostFrameCallback((_) {

@@ -792,7 +792,7 @@ class _ThemedTaskCardState extends ConsumerState<_ThemedTaskCard> {
     AsyncValue<TaskResponsibleConfigResponse?>? configAsync,
   ) {
     final isLoading = configAsync == null || configAsync.isLoading;
-    final config = configAsync?.valueOrNull;
+    final config = configAsync?.value;
     final icon = isLoading ? Icons.person_outline : _getResponsibleIcon(config);
 
     // Brug task listens tema-farve for visuelt sammenhæng
@@ -853,7 +853,7 @@ class _ThemedTaskCardState extends ConsumerState<_ThemedTaskCard> {
 
     // Hent task list for at få ejerens info
     final taskListAsync = ref.read(taskListDetailProvider(taskListId));
-    final taskList = taskListAsync.valueOrNull;
+    final taskList = taskListAsync.value;
 
     if (taskList == null) {
       ScaffoldMessenger.of(context).showSnackBar(
@@ -875,7 +875,7 @@ class _ThemedTaskCardState extends ConsumerState<_ThemedTaskCard> {
         addedMembers = [];
       }
     } else {
-      addedMembers = membersAsync.valueOrNull ?? [];
+      addedMembers = membersAsync.value ?? [];
     }
 
     // Opret en syntetisk TaskListUserResponse for ejeren
@@ -896,7 +896,7 @@ class _ThemedTaskCardState extends ConsumerState<_ThemedTaskCard> {
 
     // Hent nuværende config (kan være null/loading - det er OK)
     final configAsync = ref.read(taskResponsibleConfigProvider(task.id));
-    final currentConfig = configAsync.valueOrNull;
+    final currentConfig = configAsync.value;
 
     await showModalBottomSheet<void>(
       context: context,

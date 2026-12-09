@@ -1,4 +1,4 @@
-import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/legacy.dart';
 import 'dart:developer' as developer;
 import '../services/ai_suggestion_service.dart';
 import 'ai_suggestion_provider.dart';

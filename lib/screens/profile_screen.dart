@@ -185,7 +185,7 @@ class ProfileScreen extends ConsumerWidget {
                   isDark: isDark,
                   seedColor: seedColor,
                   onTap: () {
-                    final currentSettings = userSettingsAsync.valueOrNull;
+                    final currentSettings = userSettingsAsync.value;
                     _showEditProfileSheet(
                       context: context,
                       ref: ref,
